@@ -17,6 +17,8 @@ Hice una copia del repositorio de la práctica en mi computador desde la termina
 
 Voy a hacer una distinción; hay dos versiones de este repositorio. Una es el **repositorio remoto**, que está alojado en GitHub, y la otra es la **copia local** que se encuentra en mi computador.
 
+**Git** es un sistema de control de versiones que registra los cambios del código en una serie de *commits*, y **GitHub** es la plataforma en la nube donde se guardan esos repositorios, que permite colaborar y publicar el código de forma abierta. Un **repositorio** es la carpeta de un proyecto en Git, con todos sus archivos y el historial de sus cambios. Los apuntes de cada semana los escribo en **Markdown**, un lenguaje simple para dar formato a textos.
+
 Por el momento, lo que tengo que hacer es abrir la terminal y encontrar mi repositorio.
 
 Con **cd** busco este espacio y puedo simplemente escribir github, luego 2026 y presionar la tecla **Tab** para que autocomplete la búsqueda, ya que realmente no tengo ningún otro repositorio copiado. Por eso, me redirige automáticamente a la única opción disponible.

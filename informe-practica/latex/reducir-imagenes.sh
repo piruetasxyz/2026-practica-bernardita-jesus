@@ -6,7 +6,7 @@
 
 cd "$(dirname "$0")" || exit 1
 RAIZ=../..
-grep -ho 'semana-[0-9]*/imagenes/[^}]*' main.tex secciones/*.tex | sort -u | while read -r ruta; do
+grep -ho "semana-[0-9]*/imagenes/[^}]*" main.tex portada.tex cuerpo.tex | sort -u | while read -r ruta; do
   destino="figuras/reducidas/$ruta"
   mkdir -p "$(dirname "$destino")"
   case "$ruta" in

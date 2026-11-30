@@ -33,6 +33,8 @@ En la siguiente foto se pueden ver dos impresiones del **panel de Relo** y una d
 
 En la siguiente foto se puede ver un **panel Relo encajado en una Caja**. La tolerancia funcionó perfectamente.
 
+La **tolerancia** es el espacio que se deja entre dos piezas para que calcen, y depende de la precisión de la impresora y del material.
+
 ![foto](./imagenes/foto-10.jpeg)
 
 En la siguiente foto se puede ver la extrusión que hicimos para anotar el **registro de versiones**, en este caso, de Relo y de Recta.

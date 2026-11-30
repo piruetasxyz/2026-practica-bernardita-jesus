@@ -27,6 +27,8 @@ En la siguiente captura se puede ver un render en **OpenSCAD** del bote v0.1 rev
 
 En el piso de la caja agregamos **postes** para atornillar, con tornillos M3 × 6 mm, la fuente de poder **chufe v0 rev-b**, con postes de 11 mm y el jack hacia el agujero de la pared izquierda, y a su derecha el bus **chufebu v0 rev-b**, con postes de 6 mm.
 
+La **fuente de poder** entrega la energía a los módulos, y el **bus de poder** es la placa que distribuye esa energía a cada módulo a través de sus conectores.
+
 ### Agujeros de los tornillos
 
 Los **agujeros piloto** de los rieles y de los postes subieron de 2,6 mm a **2,9 mm**, sin **chaflán de entrada**, para poder **atornillar los paneles con los dedos**. El diámetro lo elegimos imprimiendo una prueba de agujeros, **prueba_agujeros.scad**.

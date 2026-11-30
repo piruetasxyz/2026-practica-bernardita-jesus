@@ -4,7 +4,7 @@
 
 | Fecha      | Día      | Temas                                                | Lugar     | Horas día / hora semana |
 | :--------- | :------- | :--------------------------------------------------- | :-------- | :---------------------- |
-| 2026-11-30 | Lunes    | Informe de práctica                                  |           | 000 / 000               |
+| 2026-11-30 | Lunes    |                                                      |           | 000 / 000               |
 | 2026-12-01 | Martes   |                                                      |           | 000 / 000               |
 | 2026-12-03 | Jueves   |                                                      |           | 000 / 000               |
 | 2026-12-04 | Viernes  |                                                      |           | 000 / 000               |
@@ -32,6 +32,17 @@ Esta semana actualicé el estado de los módulos de los **Popusintes**, según e
 | Está la idea, pero no el circuito    | recta    | Osciladores de ondas rectangulares    | 5 HP  |
 | Panel para agregar notas de papel    | noti     | Notas de papel                        | 10 HP |
 | Panel vacío                          | pane     | Panel ciego, sin componentes          | 5 HP  |
+| En PCB                               | chufe    | Fuente de poder                       |       |
+| En PCB                               | chufebu  | Bus de poder para los módulos         |       |
+
+## Datos de Piruetas
+
+Para completar el perfil de Piruetas en el informe usé la postulación de Piruetas a la residencia 2027 del Centro Cultural de España en Santiago. De ahí rescato dos conceptos:
+
+- **Luthería electrónica:** Es el oficio de diseñar, fabricar y reparar instrumentos musicales electrónicos, que Piruetas entiende como una práctica artística, bajo principios de código abierto, bajo costo y reparabilidad.
+- **OSHWA (Open Source Hardware Association):** Es la organización que certifica que un proyecto de hardware cumple con la definición de hardware abierto. Dos placas de los Popusintes, la fuente **chufe** y el bus **chufebu**, tienen esa certificación.
+
+En esa postulación, el equipo se organiza en tres áreas, y yo estoy en la de documentación, fotografía y tutoriales.
 
 ## Hitos de trabajo
 
@@ -101,7 +112,9 @@ Semanas: [15](../semana-15/README.md), [16](../semana-16/README.md), [17](../sem
 
 ## Informe en LaTeX
 
-El informe lo voy redactando primero en el [README del informe de práctica](../informe-practica/README.md) y, cuando esté revisado, lo paso a LaTeX en la carpeta [informe-practica/latex](../informe-practica/latex/). Para compilarlo uso **Tectonic**, y antes corro **reducir-imagenes.sh**, que hace copias livianas de las fotos para que el PDF no supere los 24 MB que pide la pauta.
+El informe lo voy redactando primero en el [README del informe de práctica](../informe-practica/README.md) y, cuando esté revisado, lo paso a LaTeX en la carpeta [informe-practica/latex](../informe-practica/latex/). El paso a LaTeX es automático: **md2tex.py** convierte el README en el informe, **reducir-imagenes.sh** hace copias livianas de las fotos para que el PDF no supere los 24 MB que pide la pauta, y **Tectonic** lo compila.
+
+Para la identidad gráfica me guié por el informe de práctica de [Mateo](https://github.com/matbutom): títulos grandes en mayúscula, texto a dos columnas y el nombre de cada sección arriba de la página. Usé las tipografías **IBM Plex Sans** para los títulos e **IBM Plex Mono** para el texto, con un rosado de acento, el mismo de los renders.
 
 ## Recursos
 

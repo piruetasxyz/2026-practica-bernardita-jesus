@@ -27,6 +27,8 @@ Hacer copia de Popusíntesis.
 
 - Salida para jack TS de 1/4" o de 1/8".
 
+Un **micrófono piezoeléctrico** es un micrófono de contacto, que capta las vibraciones de la superficie sobre la que está pegado. El **XLR** es un conector de audio de tres contactos, que se usa sobre todo para micrófonos y equipos profesionales.
+
 Como referencia revisé este modelo de caja 1590A imprimible en 3D:
 
 https://cults3d.com/es/modelo-3d/artilugios/1590a-pedal-case-enclosure-3d-printable

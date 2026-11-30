@@ -13,7 +13,7 @@
 
 ## Informe de práctica
 
-Esta semana creé la carpeta del **[informe de práctica](../informe-practica/README.md)** y ordené los **hitos de trabajo** del semestre: el inicio y la planificación, Popusíntesis y el entorno de desarrollo, los paneles y cajas Eurorack, el portafolio web, los proyectos de apoyo, la caja de Tacto 48, la fuente de poder Eurorack, el bote v0.1 rev-d y su fabricación, las salidas y la comunidad, y el cierre de la práctica.
+Esta semana creé la carpeta del **[informe de práctica](../informe-practica/latex/)** y ordené los **hitos de trabajo** del semestre: el inicio y la planificación, Popusíntesis y el entorno de desarrollo, los paneles y cajas Eurorack, el portafolio web, los proyectos de apoyo, la caja de Tacto 48, la fuente de poder Eurorack, el bote v0.1 rev-d y su fabricación, las salidas y la comunidad, y el cierre de la práctica.
 
 ## Actualización del estado de los módulos
 
@@ -112,7 +112,7 @@ Semanas: [15](../semana-15/README.md), [16](../semana-16/README.md), [17](../sem
 
 ## Informe en LaTeX
 
-El informe lo voy redactando primero en el [README del informe de práctica](../informe-practica/README.md) y, cuando esté revisado, lo paso a LaTeX en la carpeta [informe-practica/latex](../informe-practica/latex/). El paso a LaTeX es automático: **md2tex.py** convierte el README en el informe, **reducir-imagenes.sh** hace copias livianas de las fotos para que el PDF no supere los 24 MB que pide la pauta, y **Tectonic** lo compila.
+El informe lo escribo directamente en LaTeX en la carpeta [informe-practica/latex](../informe-practica/latex/), en los archivos **portada.tex** y **cuerpo.tex**. El script **reducir-imagenes.sh** hace copias livianas de las fotos para que el PDF no supere los 24 MB que pide la pauta, y **Tectonic** lo compila. Cada vez que subo un cambio a la carpeta del informe, una GitHub Action lo compila y publica el PDF siempre en el mismo [enlace](https://github.com/Bernardita-Jesus/2026-practica-bernardita-jesus/releases/download/informe/informe-practica.pdf), que es el que comparto con mis supervisores.
 
 Para la identidad gráfica me guié por el informe de práctica de [Mateo](https://github.com/matbutom): títulos grandes en mayúscula, texto a dos columnas y el nombre de cada sección arriba de la página. Usé las tipografías **IBM Plex Sans** para los títulos e **IBM Plex Mono** para el texto, con un rosado de acento, el mismo de los renders.
 

@@ -1,0 +1,56 @@
+name: Informe PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - informe-practica/**
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: informe-pdf
+  cancel-in-progress: true
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: informe-practica/latex
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar ImageMagick
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
+
+      - uses: wtfjoke/setup-tectonic@v3
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Reducir imágenes
+        run: ./reducir-imagenes.sh
+
+      - name: Compilar
+        run: |
+          tectonic -X compile main.tex
+          cp main.pdf informe-practica.pdf
+
+      - name: Publicar en el release "informe"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          notas="Compilado automáticamente desde ${GITHUB_SHA::7} el $(date -u '+%Y-%m-%d %H:%M UTC')."
+          if gh release view informe >/dev/null 2>&1; then
+            gh release edit informe --notes "$notas"
+          else
+            gh release create informe --title "Informe de práctica" --notes "$notas"
+          fi
+          gh release upload informe informe-practica.pdf --clobber
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: informe-practica
+          path: informe-practica/latex/informe-practica.pdf

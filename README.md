@@ -4,6 +4,8 @@ Práctica profesional de Bernardita Jesús, Segundo Semestre 2026.
 
 Desarrollo de carcasas para sintetizadores modulares en formato Eurorack, modeladas a partir de parámetros y código en OpenSCAD.
 
+**Informe de práctica (PDF):** [Descargar la última versión](https://github.com/Bernardita-Jesus/2026-practica-bernardita-jesus/releases/download/informe/informe-practica.pdf).
+
 ## Distribución de trabajo
 
 | Semana             | Fechas     | Temas                                        | Horas semana / totales |

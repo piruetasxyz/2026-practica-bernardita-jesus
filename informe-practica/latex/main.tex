@@ -1,0 +1,52 @@
+% informe de práctica profesional, bernardita jesús
+% compilar con pdflatex (o en overleaf) desde la carpeta informe-practica/latex.
+% las imágenes se toman de las carpetas semana-XX/imagenes del repositorio,
+% por eso hay que compilar dentro del repositorio completo.
+
+\documentclass[11pt,a4paper,oneside]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{pgfgantt}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+
+% rutas de imágenes: carpetas de cada semana y figuras propias del informe
+\graphicspath{{figuras/}{../../}}
+
+% texto pendiente de completar, en color para encontrarlo fácil
+\newcommand{\pendiente}[1]{\textcolor{magenta}{[Pendiente: #1]}}
+
+% datos de la portada
+\newcommand{\alumna}{Bernardita Jesús Lobo Baeza}
+\newcommand{\empresa}{Piruetas}
+\newcommand{\fechas}{Julio a noviembre de 2026}
+\newcommand{\horas}{301}
+
+\begin{document}
+
+\input{secciones/00-portada}
+
+\tableofcontents
+\clearpage
+
+\input{secciones/01-introduccion}
+\input{secciones/02-organizacion}
+\input{secciones/03-organigrama}
+\input{secciones/04-metodologia}
+\input{secciones/05-carta-gantt}
+\input{secciones/06-desarrollo}
+\input{secciones/07-conclusiones}
+
+\appendix
+\input{secciones/08-anexo-registro}
+
+\end{document}

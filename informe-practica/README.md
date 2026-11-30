@@ -94,3 +94,11 @@ Semanas: [05](../semana-05/README.md), [06](../semana-06/README.md), [07](../sem
 Organicé el cierre de la práctica, ordené el material del semestre y comencé a escribir este informe. En la [semana 16](../semana-16/README.md) dejé un resumen de la práctica y las ideas que más rescato: el valor del registro y de la iteración, la importancia del lenguaje en el diseño y del trabajo en comunidad.
 
 Semanas: [15](../semana-15/README.md), [16](../semana-16/README.md), [17](../semana-17/README.md).
+
+## Informe en LaTeX
+
+El informe se escribe en LaTeX, en la carpeta [latex](./latex/). El archivo principal es [main.tex](./latex/main.tex) y cada parte del informe está en [latex/secciones](./latex/secciones/), siguiendo la estructura de la pauta. Lo que falta completar aparece en color magenta como **[Pendiente: …]**.
+
+## Recursos
+
+- [Pauta y rúbrica del informe de práctica](./recursos/pauta-rubrica-informe-practica.pdf): formato, estructura de contenidos y rúbrica de evaluación del informe.

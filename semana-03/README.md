@@ -299,6 +299,10 @@ Para esta prueba "Relo 03" se tardó 18 minutos en imprimir en la Bambu Lab y se
 
 ![foto prueba](./imagenes/foto-07.jpeg)
 
+En la siguiente captura se puede ver un render de mi **primera propuesta del panel de Relo** en OpenSCAD, con las perforaciones de las perillas, los jacks, los LED y los tornillos.
+
+![captura](./imagenes/captura-31.png)
+
 ### Bote
 
 Como mencioné, Bote es una caja o estructura para un módulo Eurorack tipo **skiff**; es la **caja para los módulos Eurorack**.

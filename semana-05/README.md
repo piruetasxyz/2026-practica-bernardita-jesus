@@ -108,6 +108,10 @@ Para el pseudocódigo **enlisté** todos los elementos que tiene que tener el pa
 // entrada jack TS
 ```
 
+En la siguiente captura se puede ver un render de los paneles de la versión **v0.0.3**, que incorporó mi propuesta del panel de Relo: **relo**, **rerelo** y **recta**.
+
+![captura](./imagenes/captura-32.png)
+
 ## Salidas
 
 ### Tránsitos perceptivos

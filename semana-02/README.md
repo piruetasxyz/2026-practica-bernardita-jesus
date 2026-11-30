@@ -74,6 +74,10 @@ todas las entradas estan arriba, todas las salidas estan abajo.
 
 ![captura](./imagenes/captura01.png)
 
+En la siguiente captura se puede ver un render en **OpenSCAD** de mi primer modelo del panel de **Relo**, con los componentes representados como cilindros sobre el panel, para ubicar sus posiciones.
+
+![captura](./imagenes/captura-30.png)
+
 ### Materialidad de la carcasa
 
 Para la materialidad de **Relo**, tenemos dos principales materiales con sus respectivos procesos. En mi opinión, una de nuestras mejores opciones sería utilizar madera mecanizada, ya que en la universidad contamos con una máquina CNC que funciona mediante código y que me permitiría profundizar en esta herramienta. Este es un proceso de sustracción, y me atrevo a decir que, si decidimos utilizar este material, podemos realizar carcasas solo con madera de rescate, ya que no son carcasas muy grandes.

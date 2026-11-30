@@ -148,6 +148,10 @@ No he probado esa perilla en particular, pero, ya que nos vamos encontrando con 
 
 Las perforaciones con las que se apernan los paneles a las cajas y botes deberían tener un poco más de tolerancia. Probaría con una tolerancia de 0,1 mm.
 
+En la siguiente captura se puede ver un render de todos los paneles de la versión **v0.0.4**, la primera versión unificada, con todos los módulos de los Popusintes generados desde el mismo código común.
+
+![captura](./imagenes/captura-33.png)
+
 ## Salidas
 
 ### Popusintetizando en USACH

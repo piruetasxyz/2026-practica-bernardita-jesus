@@ -20,6 +20,37 @@ Semanas: [03](../semana-03/README.md), [04](../semana-04/README.md).
 
 Mi trabajo principal fue diseñar las carcasas de los **Popusintes** en formato **Eurorack**: paneles, cajas y botes que se actualizan desde un mismo código común. Modelé el panel del módulo Relo, escribí el seudocódigo de Rerelo y fui iterando con impresión 3D. Estandaricé las perillas, los jacks y los potenciómetros, ajusté tolerancias y cambié el ancho de los paneles a **5 y 10 HP**, después de comprobar que dos jacks no cabían lado a lado en 4 HP. Con estos cambios llegué a la versión **0.0.9**. También ajusté los módulos en VCV Rack y aprendí a versionar con **SemVer**.
 
+actualizacion del estado de los modulos:
+
+| Módulo   | Función                               | Ancho  |
+| :------- | :------------------------------------ | :----- |
+| ataconso | Interacciones entre dos chips 555     | 5 HP   |
+| compa    | Comparadora                           | 5 HP   |
+| secu     | Secuenciadora                         | 10 HP  |
+| suma     | Sumadora (mezclador de tres entradas) | 5 HP   |
+| atenu
+
+existe en placa pero no en eurorack
+
+| relo     | Relojes                               | 5 HP   |
+| rerelo   | Más relojes                           | 10 HP  |
+
+esto esta la idea pero no el circuito
+
+| compa    | Comparadora                           | 5 HP   |
+| envo     | Generadora de envolventes             | 5 HP   |
+| recta    | Osciladores de ondas rectangulares    | 5 HP   |
+
+este es para agregar notas de papeles
+
+| noti     |                                       | 10 HP  |
+
+este esta vacio
+
+| pane     | Panel ciego, sin componentes          | 5 HP   |
+
+Además está **grilla**, un panel de referencia en 5 y 10 HP que uso para probar las medidas, y el atenuador de dos canales **atenu**, que tiene su propio repositorio.
+
 Semanas: [03](../semana-03/README.md), [05](../semana-05/README.md), [06](../semana-06/README.md), [07](../semana-07/README.md), [08](../semana-08/README.md).
 
 ### Portafolio web

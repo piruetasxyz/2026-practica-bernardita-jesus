@@ -40,6 +40,7 @@ Esta semana actualicé el estado de los módulos de los **Popusintes**, según e
 Para completar el perfil de Piruetas en el informe usé la postulación de Piruetas a la residencia 2027 del Centro Cultural de España en Santiago. De ahí rescato dos conceptos:
 
 - **Luthería electrónica:** Es el oficio de diseñar, fabricar y reparar instrumentos musicales electrónicos, que Piruetas entiende como una práctica artística, bajo principios de código abierto, bajo costo y reparabilidad.
+
 - **OSHWA (Open Source Hardware Association):** Es la organización que certifica que un proyecto de hardware cumple con la definición de hardware abierto. Dos placas de los Popusintes, la fuente **chufe** y el bus **chufebu**, tienen esa certificación.
 
 En esa postulación, el equipo se organiza en tres áreas, y yo estoy en la de documentación, fotografía y tutoriales.
@@ -112,10 +113,24 @@ Semanas: [15](../semana-15/README.md), [16](../semana-16/README.md), [17](../sem
 
 ## Informe en LaTeX
 
-El informe lo escribo directamente en LaTeX en la carpeta [informe-practica/latex](../informe-practica/latex/), en los archivos **portada.tex** y **cuerpo.tex**. El script **reducir-imagenes.sh** hace copias livianas de las fotos para que el PDF no supere los 24 MB que pide la pauta, y **Tectonic** lo compila. Cada vez que subo un cambio a la carpeta del informe, una GitHub Action lo compila y publica el PDF siempre en el mismo [enlace](https://github.com/Bernardita-Jesus/2026-practica-bernardita-jesus/releases/download/informe/informe-practica.pdf), que es el que comparto con mis supervisores.
+El informe lo escribo directamente en LaTeX en la carpeta [informe-practica/latex](../informe-practica/latex/), en los archivos **portada.tex** y **cuerpo.tex**. El script **reducir-imagenes.sh** hace copias livianas de las fotos para que el PDF no supere los 24 MB que pide la pauta, y **Tectonic** lo compila.
 
 Para la identidad gráfica me guié por el informe de práctica de [Mateo](https://github.com/matbutom): títulos grandes en mayúscula, texto a dos columnas y el nombre de cada sección arriba de la página. Usé las tipografías **IBM Plex Sans** para los títulos e **IBM Plex Mono** para el texto, con un rosado de acento, el mismo de los renders.
+
+## Permalink del informe
+
+Junto a [Aarón](https://github.com/montoyamoraga) preparé un **permalink** para compartir el PDF del informe con mis supervisores. Un permalink es un enlace permanente: siempre es el mismo, pero lleva a la última versión del archivo.
+
+Para eso creé una **GitHub Action**, en el archivo **informe-pdf.yml**, que se ejecuta cada vez que subo un cambio a la carpeta **informe-practica**. La action reduce las imágenes, compila el informe con **Tectonic** y publica el PDF en un **release** del repositorio llamado **informe**, reemplazando la versión anterior. Como el nombre del release y del archivo no cambian, el enlace tampoco:
+
+[https://github.com/Bernardita-Jesus/2026-practica-bernardita-jesus/releases/download/informe/informe-practica.pdf](https://github.com/Bernardita-Jesus/2026-practica-bernardita-jesus/releases/download/informe/informe-practica.pdf)
+
+Para que funcionara en GitHub, cambié **reducir-imagenes.sh**: usaba **sips**, que solo existe en macOS, y ahora usa **ImageMagick** cuando corre en Linux. También dejé el enlace al principio del [README principal](../README.md), para tenerlo a mano.
+
+Además, borré el README del informe, porque duplicaba lo que ya estaba en LaTeX. Ahora escribo el informe solo en los archivos **.tex**, y con eso dejé de necesitar **md2tex.py**, el script que convertía el README a LaTeX.
 
 ## Recursos
 
 - [Pauta y rúbrica del informe de práctica](../informe-practica/recursos/pauta-rubrica-informe-practica.pdf): formato, estructura de contenidos y rúbrica de evaluación del informe.
+
+- [Popusintes en piruetas.xyz](https://piruetas.xyz/popusintes/): última versión de los paneles.

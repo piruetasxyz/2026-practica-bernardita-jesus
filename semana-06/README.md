@@ -199,7 +199,9 @@ También trabajamos con la condición **IF** y con valores **booleanos**, que pe
 Los operadores lógicos permiten establecer instrucciones y relaciones dentro del código. En JavaScript, los principales son:
 
 - **AND:** &&
+
 - **OR:** ||
+
 - **NOT:** !
 
 También vimos otros conceptos relacionados, como **NAND** y **NOR**, que corresponden a operaciones derivadas de AND y OR.
@@ -207,9 +209,13 @@ También vimos otros conceptos relacionados, como **NAND** y **NOR**, que corres
 Dentro de las funciones utilizadas en el código se encuentran:
 
 - **translate:** permite trasladar un elemento y establecer su ubicación.
+
 - **rotate:** permite rotar elementos.
+
 - **push / pop:** permiten guardar y recuperar transformaciones dentro del código.
+
 - **millis:** permite trabajar con el tiempo y generar cambios en función de este.
+
 - **constrain:** permite establecer restricciones a los valores.
 
 También se abordaron conceptos relacionados con la visualización digital, como **aliasing, antialiasing y moiré**.
@@ -227,9 +233,13 @@ También vimos la lógica de construcción de una grilla a partir de dos funcion
 Algunos de los referentes revisados durante la clase fueron:
 
 - Mark Wilson
+
 - Vera Molnár
+
 - Jean-Pierre Hébert
+
 - Roman Verostko
+
 - Victor Vasarely
 
 Esta clase me ayudó a comprender de una manera más amplia el potencial de las matemáticas dentro del diseño. Al trabajar actualmente en el modelado de piezas 3D en OpenSCAD, he estado utilizando medidas, variables y **relaciones entre elementos** para construir objetos de manera **paramétrica**.

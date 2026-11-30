@@ -14,6 +14,8 @@
 
 Mediante la lectura de este borrador a la candidatura del proyecto de tesis, comprendí el fin y el planteamiento de esta tesis, que busca, a nivel cultural, popularizar la síntesis, dándole el valor material situado, **software** y **hardware** de fuente abierta y a bajo costo.
 
+Los **Popusintes** son la colección de sintetizadores modulares de este proyecto, en formato Eurorack y en su versión virtual en VCV Rack.
+
 Me hizo mucho sentido con la tesis el valor que le estamos dando al modelado 3D con código, no solo para poder hacerlo escalable, lo cual me parece una promesa muy bella, sino también tomar la responsabilidad de hacer proyectos replicables, que se puedan modificar y potenciar; la **permacomputación** como lo contrario de la obsolescencia programada, pura resistencia.
 
 Hundred Rabbits, viajeros en barco que practican la permacomputación, modificando y arreglando su barco.
@@ -298,6 +300,10 @@ En la siguiente captura se muestra cómo, después de incorporar las nuevas medi
 Para esta prueba "Relo 03" se tardó 18 minutos en imprimir en la Bambu Lab y se utilizaron 7 g de filamento PLA Basic de Bambu Lab.
 
 ![foto prueba](./imagenes/foto-07.jpeg)
+
+En la siguiente captura se puede ver un render de mi **primera propuesta del panel de Relo** en OpenSCAD, con las perforaciones de las perillas, los jacks, los LED y los tornillos.
+
+![captura](./imagenes/captura-31.png)
 
 ### Bote
 

@@ -22,6 +22,10 @@ Con este cambio, ya vamos en la versión **0.0.9**.
 
 adjuntar foto de las impresiones en comparación*
 
+En la siguiente captura se puede ver un render de todos los paneles de la versión **v0.0.9**, con los nuevos anchos de **5 HP** y **10 HP**.
+
+![captura](./imagenes/captura-35.png)
+
 ## Portafolio web
 
 [Aarón](https://github.com/montoyamoraga) me encargó trabajar en mi **portafolio**, ya que es necesario para postular a cualquier trabajo o ayudantía y para mostrar mis proyectos.

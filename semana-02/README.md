@@ -22,6 +22,8 @@ La verdad, aún me ha costado acostumbrarme a trabajar desde la terminal. He com
 
 Para la carcasa tenemos dos elementos importantes: el módulo **rack**, que tiene su correspondiente PCB, y un panel donde van las perforaciones para las perillas, los tornillos y las entradas y salidas jack TS.
 
+La **PCB** (*Printed Circuit Board*) es la placa de circuito impreso donde se sueldan y conectan los componentes electrónicos.
+
 Revisamos algunas funciones de los sintetizadores para comprender sus posibles salidas y la interacción de Relo. Hoy comprendí en profundidad la propuesta de este módulo de sintetizador, en el cual se puede entender la referencia directa con DrumMachine.
 
 Sistema autocontenido.
@@ -66,7 +68,7 @@ Con el comando **translate()** podemos desplazar una figura dentro del espacio. 
 
 #### Módulo PCB Eurorack Relo
 
-Me instalé VCV Rack para poder explorar el módulo de Relo. Este sintetizador cuenta con dos osciladores y tres perillas: una para controlar el oscilador, otra para la desincronización entre ambos osciladores y una tercera para ajustarla. Además, tiene un botón que los sincroniza y dos entradas y dos salidas tipo jack TS.
+**VCV Rack** es un programa de código abierto que simula un sintetizador modular Eurorack en el computador. Me instalé VCV Rack para poder explorar el módulo de Relo. Este sintetizador cuenta con dos osciladores y tres perillas: una para controlar el oscilador, otra para la desincronización entre ambos osciladores y una tercera para ajustarla. Además, tiene un botón que los sincroniza y dos entradas y dos salidas tipo jack TS.
 
 todas las entradas estan arriba, todas las salidas estan abajo.
 
@@ -74,18 +76,22 @@ todas las entradas estan arriba, todas las salidas estan abajo.
 
 ![captura](./imagenes/captura01.png)
 
+En la siguiente captura se puede ver un render en **OpenSCAD** de mi primer modelo del panel de **Relo**, con los componentes representados como cilindros sobre el panel, para ubicar sus posiciones.
+
+![captura](./imagenes/captura-30.png)
+
 ### Materialidad de la carcasa
 
 Para la materialidad de **Relo**, tenemos dos principales materiales con sus respectivos procesos. En mi opinión, una de nuestras mejores opciones sería utilizar madera mecanizada, ya que en la universidad contamos con una máquina CNC que funciona mediante código y que me permitiría profundizar en esta herramienta. Este es un proceso de sustracción, y me atrevo a decir que, si decidimos utilizar este material, podemos realizar carcasas solo con madera de rescate, ya que no son carcasas muy grandes.
 
 Esta carcasa debe seguir una lógica de caja: debe poder abrirse, montarse y desmontarse. Para ello, deberíamos utilizar herrajes, tornillos e insertos. La madera es un material muy provechoso, ya que se puede grabar, impermeabilizar, enlacar, pintar, prensar, entre otros procesos.
 
-Para los prototipos de esta carcasa, definitivamente vamos a utilizar impresión 3D, con el fin de imprimir pruebas de la misma PCB de **Relo**. Para esto utilizaré la impresora 3D **Bambu Lab**.
+Para los prototipos de esta carcasa, definitivamente vamos a utilizar impresión 3D, con el fin de imprimir pruebas de la misma PCB de **Relo**. Para esto utilizaré la impresora 3D **Bambu Lab**. Las piezas para esta impresora se preparan en su programa, **Bambu Studio**.
 
 ![foto](./imagenes/foto01.jpeg)
 
 #### Pruebas materiales
 
-Como primera prueba de OpenSCAD y de la materialidad, imprimimos un diseño estándar de una PCB en formato Eurorack utilizando PLA en la impresora 3D Bambu Lab. Este primer testeo nos permitió visualizar un resultado físico del modelo, comprobar las uniones y evaluar posibles ajustes.
+Como primera prueba de OpenSCAD y de la materialidad, imprimimos un diseño estándar de una PCB en formato Eurorack utilizando PLA en la impresora 3D Bambu Lab. El **PLA** es un plástico biodegradable que se usa como filamento en la impresión 3D. Este primer testeo nos permitió visualizar un resultado físico del modelo, comprobar las uniones y evaluar posibles ajustes.
 
 ![foto](imagenes/foto05.jpg)

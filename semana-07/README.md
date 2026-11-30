@@ -23,6 +23,8 @@ Bueno, y no solo por un hecho funcional. Yo creo que realmente sería incompatib
 
 #### Jacks TS de 3,5 mm
 
+Un **jack TS** es un conector de audio de dos contactos: punta (*tip*) y manga (*sleeve*). En los módulos Eurorack se usa el de 3,5 mm.
+
 Por el lado de las entradas y salidas, los jacks TS de 3,5 mm son piezas que, en el fondo, tienen un cilindro con una rosca que atraviesa la perforación del panel y luego se ajusta con una tuerca. En las pruebas de la versión 0.0.6, estas piezas quedaban un poco ajustadas, por lo que fui ajustando las medidas a través de un proceso de iteración.
 
 En estas mismas pruebas determiné que, en los módulos de 4 HP, donde existen dos columnas de grilla, no es posible tener dos jacks uno al lado del otro, o al menos no sin dejar una mayor distancia entre ellos y un margen que resulta preocupantemente reducido y endeble, dependiendo del material.
@@ -55,6 +57,10 @@ Como mencioné, antes los paneles los estábamos desarrollando en dos medidas, e
 | 10 HP |   50,80 mm |
 
 Ya que en las pruebas con los elementos no podían montarse sobre los paneles de 4 HP dos entradas o salidas de jacks TS de 3,5 mm una al lado de la otra, decidí cambiar las medidas de los paneles a 5 HP y 10 HP.
+
+En la siguiente captura se puede ver un render de todos los paneles de la versión **v0.0.7**, con las medidas corregidas de las perforaciones de los jacks TS y la perilla unificada a un solo tamaño.
+
+![captura](./imagenes/captura-34.png)
 
 ## Escáner
 

@@ -33,6 +33,8 @@ En la siguiente foto se pueden ver dos impresiones del **panel de Relo** y una d
 
 En la siguiente foto se puede ver un **panel Relo encajado en una Caja**. La tolerancia funcionó perfectamente.
 
+La **tolerancia** es el espacio que se deja entre dos piezas para que calcen, y depende de la precisión de la impresora y del material.
+
 ![foto](./imagenes/foto-10.jpeg)
 
 En la siguiente foto se puede ver la extrusión que hicimos para anotar el **registro de versiones**, en este caso, de Relo y de Recta.
@@ -107,6 +109,10 @@ Para el pseudocódigo **enlisté** todos los elementos que tiene que tener el pa
 
 // entrada jack TS
 ```
+
+En la siguiente captura se puede ver un render de los paneles de la versión **v0.0.3**, que incorporó mi propuesta del panel de Relo: **relo**, **rerelo** y **recta**.
+
+![captura](./imagenes/captura-32.png)
 
 ## Salidas
 

@@ -171,6 +171,12 @@
   \par\smallskip\noindent\small\renewcommand{\arraystretch}{1.25}%
   \tabularx{\linewidth}{@{}>{\bfseries}p{4.2cm} X@{}}}{\endtabularx\par}
 
+% línea gris que separa una ficha de lo que va antes
+\newcommand{\lineaficha}{%
+  \par\nointerlineskip\vspace{0.8em}%
+  \noindent{\color{grisclaro}\rule{\linewidth}{0.6pt}}\par\nointerlineskip
+  \vspace{1em}}
+
 % código del proyecto y, justo debajo, su ficha, en la misma página: todo va dentro de una minipage
 % para que la ficha nunca quede separada del código.
 % [#1] escala de la letra del código (1 por defecto), #2 título del código, #3 descripción,
@@ -188,9 +194,7 @@
     \input{#4}
     \end{multicols}}%
     \nointerlineskip\vbox to \alturacodigo{\box0\vss}}
-    \par\nointerlineskip\vspace{0.8em}
-    \noindent{\color{grisclaro}\rule{\linewidth}{0.6pt}}\par\nointerlineskip
-    \vspace{1em}
+    \lineaficha
     \subseccion{5. Ficha del proyecto}
     \begin{ficha}
     #5

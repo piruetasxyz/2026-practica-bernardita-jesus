@@ -93,7 +93,7 @@ El equipo son cinco personas de diseño y artes sonoras y mediales. Cuenta con i
 \end{itemize}
 \end{multicols}
 \par\medskip{\small\renewcommand{\arraystretch}{1.3}
-\begin{tabularx}{\linewidth}{@{}lX@{}}
+\begin{tabularx}{\linewidth}{@{}l@{\hspace{0.9cm}}X@{}}
 \toprule
 \textbf{Persona} & \textbf{Rol y tareas} \\
 \midrule
@@ -148,7 +148,7 @@ La siguiente carta Gantt muestra los proyectos y tareas de la práctica por sema
 \ganttbar{Caja de Tacto 48}{10}{13} \\
 \ganttbar{Fuente de poder Eurorack}{12}{12} \ganttbar{}{18}{18} \\
 \ganttbar{Salidas y comunidad}{5}{9} \ganttbar{}{14}{14} \\
-\ganttbar{Bote v0.1 rev-d y fabricación}{17}{18} \\
+\ganttbar{Bote v0.1 rev-e y fabricación}{17}{18} \\
 \ganttbar{Cierre e informe de práctica}{15}{19}
 \end{ganttchart}}\par\medskip
 \begin{multicols}{2}
@@ -160,11 +160,11 @@ En esta sección presento los proyectos en los que participé durante la prácti
 
 \begin{itemize}
 \item \textbf{Proyecto \#1:} Cajas y paneles de los Popusintes.
-\item \textbf{Proyecto \#2:} Bote v0.1 rev-d.
+\item \textbf{Proyecto \#2:} Bote v0.1 rev-e.
 \item \textbf{Proyecto \#3:} Caja de Tacto 48.
 \end{itemize}
 
-Además, como desarrollo personal de herramientas, trabajé en mi portafolio web.
+Además, en el capítulo «Encargo» presento el desarrollo de mi portafolio web.
 
 \proyecto{1}{Cajas y paneles de los Popusintes}
 \begin{multicols}{2}
@@ -271,29 +271,28 @@ Luego de que \href{https://github.com/montoyamoraga}{Aarón} encargara una serie
 \vspace{0.35em}
 {\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Módulos atenu, en amarillo, y suma, en naranjo, armados con sus paneles impresos en PLA y las perillas unificadas.\par}
 \smallskip
-\clearpage
-\subseccion{Código de las cajas y paneles}
-{\scriptsize\color{gris}Todo el código OpenSCAD de las cajas y paneles de los Popusintes: 46 archivos y 1278 líneas, desde las constantes y piezas comunes hasta el panel de cada módulo.\par}\medskip
-{\setlength{\parskip}{0pt}\setlength{\columnsep}{0.3cm}\setlength{\lineskiplimit}{-\maxdimen}
-\begin{multicols*}{6}
-\input{codigo/codigo-paneles}
-\end{multicols*}}
-\clearpage
-\subseccion{5. Ficha del proyecto}
-\begin{ficha}
+\codigoyficha{Código de las cajas y paneles}
+{Todo el código OpenSCAD de las cajas y paneles de los Popusintes: 46 archivos y 1278 líneas, desde las constantes y piezas comunes hasta el panel de cada módulo.}
+{codigo/codigo-paneles}{
 Nombre & Cajas y paneles de los Popusintes \\
 Cliente & Piruetas, proyecto Popusíntesis \\
 Fechas & Julio a noviembre de 2026 \\
 Autores & Bernardita Jesús Lobo Baeza, Aarón Montoya-Moraga \\
 Realización técnica & OpenSCAD, impresión 3D en PLA (Bambu Lab), Git y GitHub \\
-\end{ficha}
-\proyecto{2}{Bote v0.1 rev-d}
+}
+\proyecto{2}{Bote v0.1 rev-e}
 \begin{multicols}{2}
 \subseccion{1. Visión general del proyecto}
-El \textbf{bote} es la caja que reúne varios módulos Eurorack de los Popusintes, con rieles para atornillar los paneles. El encargo fue corregir sus dimensiones, su altura y sus perforaciones, e incorporar la fuente de poder \textbf{chufe} y el bus \textbf{chufebu}, diseñados por \href{https://github.com/montoyamoraga}{Aarón} junto a \href{https://github.com/misaaaaaa}{Mati}, para fabricar los botes finales de la tesis de diciembre.
+El \textbf{bote} es una caja Eurorack imprimible en 3D, modelada en OpenSCAD a partir de las constantes y los módulos compartidos que desarrollé para las cajas y paneles de Popusíntesis. Su función es reunir varios módulos Eurorack. Los paneles se atornillan con tornillos M3 a los rieles superior e inferior, mientras que las paredes laterales tienen perforaciones para permitir el paso del bus de poder.
+
+El encargo fue corregir sus dimensiones, su altura y sus perforaciones, e incorporar la fuente de poder \textbf{chufe} y el bus \textbf{chufebu}, diseñados por \href{https://github.com/montoyamoraga}{Aarón} junto a \href{https://github.com/misaaaaaa}{Mati}, para fabricar los botes que se utilizarían en la tesis.
 
 \subseccion{2. Desarrollo}
-Junto a Aarón bajamos la profundidad útil a 60 mm, agregamos postes en el piso para atornillar la fuente y el bus, y subimos los agujeros piloto de los rieles a 2,9 mm, después de imprimir una prueba de agujeros. Yo rediseñé los agujeros del bus de poder en las paredes laterales. El bote fue cambiando revisión a revisión: pasó de 48 HP y 90 mm de profundidad útil a 40 HP y 60 mm, y desde rev-d lleva la fuente y el bus en el piso.
+El trabajo consistió en ajustar el diseño del bote mediante distintas revisiones, probando sus dimensiones y la disposición de los componentes. La primera versión, rev-a, tenía un ancho de 48 HP y una profundidad útil de 90 mm. En las siguientes revisiones fui modificando estas medidas hasta llegar a un ancho de 40 HP y una profundidad útil de 60 mm.
+
+Junto a \href{https://github.com/montoyamoraga}{Aarón} redujimos la profundidad útil e incorporamos postes en el piso para atornillar la fuente de poder y el bus. También ajustamos los agujeros piloto de los rieles para los tornillos M3: después de imprimir una prueba de agujeros, aumentamos su diámetro a 2,9 mm.
+
+Por mi parte, rediseñé las perforaciones de las paredes laterales para permitir el paso del bus de poder. Este elemento también fue cambiando durante las revisiones, tanto en sus dimensiones como en su geometría.
 
 \end{multicols}
 % Renders de la línea temporal de bote del portafolio, con la misma cámara y el mismo encuadre para comparar tamaños.
@@ -310,41 +309,44 @@ Junto a Aarón bajamos la profundidad útil a 60 mm, agregamos postes en el piso
 \vspace{0.35em}
 {\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Evolución del bote de rev-a a rev-e, en los renders de mi portafolio, con la misma cámara para comparar sus tamaños.\par}
 \smallskip
-% Una de las primeras versiones del bote, centrada; debajo, el render de rev-d antes del cambio y la prueba de pared, del mismo tamaño.
-\setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
-\par\smallskip
-{\centering
-\begin{minipage}[t]{\anchocol}
-  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchocol}{0.5\anchocol}{1.9095}{0.5}{0.5}{semana-19/imagenes/foto-48.jpg}}\par
+% Fila de tres imágenes del proceso, del mismo tamaño: una de las primeras versiones, rev-d con la media elipse y la prueba de pared.
+\setlength{\anchotres}{\dimexpr(\textwidth-2\columnsep)/3\relax}
+\par\smallskip\noindent
+\begin{minipage}[t]{\anchotres}
+  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchotres}{0.72\anchotres}{1.9095}{0.5}{0.5}{semana-19/imagenes/foto-48.jpg}}\par
   {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Una de las primeras versiones del bote, impresa en PLA, con paneles v0.0.4 montados sobre los rieles.\par}
-\end{minipage}\par}
-\par\medskip\noindent
-\begin{minipage}[t]{\anchocol}
-  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchocol}{0.64\anchocol}{1.4286}{0.5}{0.53}{semana-17/imagenes/captura-27.png}}\par
+\end{minipage}%
+\hspace{\columnsep}%
+\begin{minipage}[t]{\anchotres}
+  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchotres}{0.72\anchotres}{1.4286}{0.5}{0.53}{semana-17/imagenes/captura-27.png}}\par
   {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote rev-d antes del cambio, con la perforación en media elipse.\par}
 \end{minipage}%
 \hspace{\columnsep}%
-\begin{minipage}[t]{\anchocol}
-  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchocol}{0.64\anchocol}{1.4286}{0.5}{0.53}{semana-17/imagenes/captura-26.png}}\par
+\begin{minipage}[t]{\anchotres}
+  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchotres}{0.72\anchotres}{1.4286}{0.5}{0.53}{semana-17/imagenes/captura-26.png}}\par
   {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Prueba de pared con la nueva perforación en forma de trapecio.\par}
 \end{minipage}\par\smallskip
 \clearpage
 \begin{multicols}{2}
 \subseccion{3. Fundamentos}
-El bote se imprime con la base sobre la cama, así que el borde de arriba de la perforación queda sin apoyo. El rectángulo dejaba un puente recto largo y la media elipse quedaba en voladizo. Por eso pasé a un \textbf{trapecio} de 70 mm abajo y 35 mm arriba, con los lados a unos 63 grados, que se imprime sin soportes. Antes de imprimir la caja completa, probé la perforación en un tramo de pared.
+Una de las decisiones de diseño más importantes fue modificar la geometría de la perforación lateral para el bus de poder, considerando las condiciones de impresión 3D.
+
+El bote se imprime con la base apoyada sobre la cama de impresión, por lo que el borde superior de la perforación queda sin apoyo. En las primeras pruebas, el rectángulo generaba un puente recto demasiado largo, mientras que la media elipse dejaba una zona en voladizo. Para resolverlo, diseñé una perforación \textbf{trapezoidal}, con una base inferior de 70 mm y una superior de 35 mm. Sus lados tienen una inclinación aproximada de 63 grados, lo que permite imprimirla sin utilizar soportes.
+
+Antes de imprimir la caja completa, probé esta geometría en un tramo de pared para comprobar el resultado.
 
 \subseccion{4. Resultados}
-Compramos filamentos de PLA amarillo, naranja y verde y comenzamos a fabricar los botes finales, uno para cada comisión de la tesis. En ellos montamos la fuente de poder y las entradas para los módulos Eurorack.
+Después de las distintas revisiones, llegamos a la versión \textbf{rev-e} del bote. Para su fabricación compramos filamentos de PLA amarillo, naranja y verde y comenzamos a imprimir las unidades destinadas a las distintas comisiones de la tesis.
 
-\pendiente{opinión del equipo}
+En los botes finales montamos la fuente de poder chufe, el bus chufebu y los módulos Eurorack. También realizamos pruebas de conexión y funcionamiento, utilizando el módulo suma y un osciloscopio para observar la señal.
 
 \end{multicols}
 \setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
 % Dos fotos del bote final armado (recortadas a la misma proporción que las del osciloscopio).
 \par\smallskip\noindent
-\fotorecorte{\anchocol}{0.45\textwidth}{0.8507}{0.5}{0.5}{semana-19/imagenes/foto-49.jpg}%
+\fotorecorte{\anchocol}{0.36\textwidth}{0.8507}{0.5}{0.5}{semana-19/imagenes/foto-49.jpg}%
 \hspace{\columnsep}%
-\fotorecorte{\anchocol}{0.45\textwidth}{0.846}{0.5}{0.5}{semana-19/imagenes/foto-50.jpg}\par
+\fotorecorte{\anchocol}{0.36\textwidth}{0.846}{0.5}{0.5}{semana-19/imagenes/foto-50.jpg}\par
 \vspace{0.35em}
 {\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote final impreso en PLA amarillo, con un módulo VCF de Clacktronics, la fuente chufe y el bus chufebu montados.\par}
 \smallskip
@@ -356,80 +358,141 @@ Compramos filamentos de PLA amarillo, naranja y verde y comenzamos a fabricar lo
 \vspace{0.35em}
 {\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote impreso en PLA amarillo, con el módulo suma, la fuente chufe y el bus chufebu conectados, probando la señal en un osciloscopio.\par}
 \smallskip
-\clearpage
-\subseccion{Código del bote}
-{\scriptsize\color{gris}Todo el código OpenSCAD del bote: 17 archivos y 1199 líneas, con las cinco revisiones de la caja, de rev-a a rev-e, y las pruebas de agujeros y de pared.\par}\medskip
-{\setlength{\parskip}{0pt}\setlength{\columnsep}{0.3cm}\setlength{\lineskiplimit}{-\maxdimen}
-\begin{multicols*}{6}
-\input{codigo/codigo-bote}
-\end{multicols*}}
-\clearpage
-\begin{multicols}{2}
-\subseccion{5. Ficha del proyecto}
-\end{multicols}
-\begin{ficha}
-Nombre & Bote v0.1 rev-d \\
+\codigoyficha{Código del bote}
+{Todo el código OpenSCAD del bote: 17 archivos y 1199 líneas, con las cinco revisiones de la caja, de rev-a a rev-e, y las pruebas de agujeros y de pared.}
+{codigo/codigo-bote}{
+Nombre & Bote v0.1 rev-e \\
 Cliente & Piruetas, proyecto Popusíntesis \\
 Fechas & Noviembre de 2026 \\
 Autores & Aarón Montoya-Moraga, Bernardita Jesús Lobo Baeza \\
 Realización técnica & OpenSCAD, impresión 3D en PLA, PCB chufe y chufebu \\
-\end{ficha}
+}
 \proyecto{3}{Caja de Tacto 48}
 \begin{multicols}{2}
 \subseccion{1. Visión general del proyecto}
-\textbf{Tacto 48} es un amplificador para micrófono piezoeléctrico. El encargo consistía en diseñar su caja, con un conector XLR y un \textbf{jack TS} (Tip-Sleeve), un conector de audio de 3,5 mm con dos contactos, la punta y la manga, en un formato tipo pedal, como una caja de aluminio Hammond 1590A.
+\textbf{Tacto 48} es un amplificador para micrófono piezoeléctrico. El encargo consistía en diseñar su caja, con un conector XLR y un \textbf{jack TS} (Tip-Sleeve), un conector de audio de 3,5 mm con dos contactos, la punta y la manga, en un formato tipo pedal, utilizando una caja de aluminio Hammond 1590A.
 
 \subseccion{2. Desarrollo}
-Primero diseñé una caja impresa en 3D, la versión \textbf{v0.0.1}, para probar que los conectores calzaran. Después pasé a la caja de aluminio 1590A. Antes de diagramar dónde debía ir cada elemento, desarmé un pedal para ver otras soluciones de diseño que han tomado algunas marcas al usar cajas Hammond. Como la caja viene armada, diseñé \textbf{guías impresas en 3D} para marcar y perforar sus extremos, y las fui corrigiendo hasta la versión \textbf{v0.0.4}.
+Primero diseñé una caja impresa en 3D, la versión \textbf{v0.0.1}, para probar que los conectores calzaran. Después pasé a la caja de aluminio 1590A. Antes de definir dónde debía ir cada elemento, desarmé un pedal para observar otras soluciones de diseño utilizadas por distintas marcas al trabajar con cajas Hammond.
+
+Como la caja viene armada, diseñé \textbf{guías impresas en 3D} para marcar y perforar sus extremos. Fui corrigiéndolas a partir de las pruebas hasta llegar a la versión \textbf{v0.0.4}.
 
 \end{multicols}
 \figura[\textwidth]{foto-34-fondo-negro.jpg}{Tapas impresas de Tacto 48, versión v0.0.1, con el conector XLR y el jack.}
+% Fila de dos fotos de las guías, del mismo tamaño.
+\setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
+\par\smallskip\noindent
+\begin{minipage}[t]{\anchocol}
+  \centering\fotorecorte{\anchocol}{0.62\anchocol}{1.629}{0.5}{0.5}{semana-13/imagenes/foto-35.jpg}\par
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Guías de las versiones v0.0.2 y v0.0.3, con sus discos del XLR.\par}
+\end{minipage}%
+\hspace{\columnsep}%
+\begin{minipage}[t]{\anchocol}
+  \centering\fotorecorte{\anchocol}{0.62\anchocol}{1.8397}{0.5}{0.5}{semana-13/imagenes/foto-36.jpg}\par
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Guías de la versión v0.0.4 junto a la caja de aluminio ya perforada.\par}
+\end{minipage}\par\smallskip
+\clearpage
 \begin{multicols}{2}
-\figura{semana-13/imagenes/foto-35.jpg}{Guías de las versiones v0.0.2 y v0.0.3, con sus discos del XLR.}
-\figura{semana-13/imagenes/foto-36.jpg}{Guías de la versión v0.0.4 junto a la caja de aluminio ya perforada.}
 \subseccion{3. Fundamentos}
-El corte láser CO2, el que hay en la universidad, no corta aluminio, y la caja ya viene armada, así que no se puede cortar en una cortadora plana. Por eso opté por perforar con taladro, con guías impresas que abrazan la caja para que no se mueva. Separé las guías en una para marcar y otra para perforar, agregué discos para marcar el centro de las perforaciones grandes y subí la tolerancia de 0,2 a 0,4 mm, porque las guías no calzaban bien en la caja.
+El corte láser CO\textsubscript{2} disponible en la universidad no corta aluminio y, como la caja ya viene armada, tampoco es posible utilizar una cortadora plana. Por eso opté por perforarla con un taladro, utilizando guías impresas en 3D que abrazan la caja para mantenerla en su posición.
+
+Separé las guías en una pieza para marcar y otra para perforar. También agregué discos para marcar el centro de las perforaciones grandes y aumenté la tolerancia de 0,2 a 0,4 mm, porque las primeras guías no calzaban bien en la caja.
 
 \subseccion{4. Resultados}
-Con las guías v0.0.4 perforé la caja e instalé el XLR y el jack. El proceso de fabricación de las perforaciones terminó convirtiéndose en una manualidad y una artesanía, ya que la broca que escogí no fue la correcta. Perdón por eso, \href{https://github.com/montoyamoraga}{Aarón}. Aprendí que la perforación grande del XLR debería hacerse con una \textbf{broca corona} y que conviene tener un Dremel para desbastar la tapa.
+Con las guías v0.0.4 perforé la caja e instalé el XLR y el jack. Durante el proceso de fabricación comprobé que la broca que escogí no era la más adecuada. Aprendí que la perforación grande del XLR debería hacerse con una \textbf{broca corona} y que conviene contar con un Dremel para desbastar la tapa.
 
 \end{multicols}
 \figura[\textwidth]{semana-13/imagenes/foto-37.jpg}{Caja de aluminio terminada, con el XLR y el jack instalados.}
-\begin{multicols}{2}
-\subseccion{5. Ficha del proyecto}
-\end{multicols}
-\begin{ficha}
+\codigoyficha[1.85]{Código de la caja de Tacto 48}
+{Todo el código OpenSCAD de la caja de Tacto 48: 5 archivos y 462 líneas, con las constantes y formas comunes, la caja de aluminio 1590A y las plantillas para marcar y perforar.}
+{codigo/codigo-tacto48}{
 Nombre & Caja de Tacto 48 \\
 Cliente & Piruetas \\
 Fechas & Septiembre y octubre de 2026 \\
 Autores & Bernardita Jesús Lobo Baeza; diseño de la placa: Matías Serrano y Aarón Montoya-Moraga \\
 Realización técnica & OpenSCAD, impresión 3D en PLA, caja de aluminio Hammond 1590A, taladro y brocas \\
-\end{ficha}
-\clearpage
-\markboth{proyectos · desarrollo personal de herramientas}{}%
-\addcontentsline{toc}{section}{Desarrollo personal de herramientas}%
+}
+\clearpage\addcontentsline{toc}{chapter}{ENCARGOS}
+\capitulodoble[section]{Encargo}{Desarrollo de portafolio web}{Desarrollo de portafolio web}{encargo · desarrollo de portafolio web}
 \begin{multicols}{2}
-\seccion{Desarrollo personal de herramientas}
-\subseccion{Portafolio web}
-\href{https://github.com/montoyamoraga}{Aarón} me encargó trabajar en mi \textbf{portafolio}, ya que es necesario para postular a cualquier trabajo o ayudantía y para mostrar mis proyectos.
+\subseccion{1. Visión general del encargo}
+\href{https://github.com/montoyamoraga}{Aarón} me encargó desarrollar mi \textbf{portafolio web}, ya que es una herramienta importante para postular a trabajos y ayudantías, además de permitir mostrar y compartir mis proyectos. Partí desde cero, sin experiencia previa en el desarrollo de páginas web, por lo que este encargo también significó una instancia de aprendizaje.
 
-Hice una selección de proyectos de los que tenía buenos registros; por experiencia, nuevamente reitero que el registro es importante en un proceso artístico y creativo. Tomé como referente la web de lav.io, por sus previsualizaciones de los proyectos, su simpleza, que todo funciona como vínculo y que las descripciones son breves. Armé una web con tres secciones: Proyectos, Docencia y Sobre mí.
+\subseccion{2. Desarrollo}
+Primero hice una selección de proyectos que contaran con buenos registros visuales. Para orientar el diseño, tomé como referente la página web de lav.io, especialmente por sus previsualizaciones de los proyectos, su simpleza y la forma en que utiliza vínculos y descripciones breves.
 
-\pendiente{resultado del portafolio y su link}
+Desarrollé la página utilizando \textbf{HTML} y \textbf{CSS}, aprendiendo a construir su estructura, incorporar imágenes y renders para visualizar mis modelados 3D y crear botones, vínculos e interacciones que permitieran navegar por sus contenidos. También aprendí a utilizar \textbf{GitHub} para publicar la página web.
 
+Organicé el portafolio en tres secciones: Proyectos, Docencia y Sobre mí. Durante este proceso fui aprendiendo a resolver tanto la presentación visual de los trabajos como la navegación y las interacciones dentro del sitio.
+
+\subseccion{3. Aprendizajes y resultados}
+El desarrollo del portafolio me permitió adquirir herramientas de programación y desarrollo web que posteriormente pude aplicar en otros proyectos desde la universidad. Aprender a construir páginas, incorporar imágenes y desarrollar interacciones amplió mis posibilidades para presentar y compartir mi trabajo, pero también para crear nuevas herramientas digitales.
+
+El portafolio se convirtió así en algo más que una plataforma para reunir mis proyectos: fue un punto de partida para seguir explorando el desarrollo web como una herramienta dentro de mi práctica de diseño.
+
+El portafolio está publicado en \url{https://bernardita-jesus.github.io/portafolio/}.
+
+\end{multicols}
+% Capturas del portafolio: el inicio y, debajo, dos proyectos del mismo alto (Tacto 48 con el visor 3D en su vista explosionada y Grabaciones de sonido).
+\par\smallskip\noindent
+\begin{minipage}{\textwidth}
+  \centering\marco{\includegraphics[width=0.86\textwidth]{portafolio-inicio.jpg}}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Inicio del portafolio, con la grilla de proyectos.\par}
+\end{minipage}\par\smallskip
+\setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
+\par\smallskip\noindent
+\begin{minipage}[t]{\anchocol}
+  \centering\marco{\fotorecorte{\dimexpr\anchocol-2.4pt\relax}{0.8\anchocol}{1.2203}{0.5}{0.5}{portafolio-tacto48.jpg}}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Página de Tacto48, con el visor 3D en su vista explosionada: la caja, el conector XLR, la placa y la tapa separados.\par}
+\end{minipage}%
+\hspace{\columnsep}%
+\begin{minipage}[t]{\anchocol}
+  \centering\marco{\fotorecorte{\dimexpr\anchocol-2.4pt\relax}{0.8\anchocol}{1.6}{0.5}{0.5}{portafolio-grabaciones.jpg}}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Página de Grabaciones de sonido, con las composiciones y grabaciones de campo junto a los instrumentos en 3D.\par}
+\end{minipage}\par\smallskip
+\begin{multicols}{2}
+\subseccion{4. Ficha del encargo}
 \end{multicols}
 \begin{ficha}
 Nombre & Portafolio web \\
 Cliente & Proyecto personal, por encargo de Aarón Montoya-Moraga \\
-Fechas & Septiembre de 2026 \\
-Autores & Bernardita Jesús Lobo Baeza \\
-Realización técnica & HTML y CSS, GitHub \\
+Fechas & Noviembre de 2026 \\
+Autora & Bernardita Jesús Lobo Baeza \\
+Realización técnica & HTML, CSS y GitHub \\
 \end{ficha}
+\capitulodoble[section]{Otras actividades}{Salidas, encuentros y participación artística}{Otras actividades: salidas, encuentros y participación artística}{otras actividades · salidas, encuentros y participación artística}
 \begin{multicols}{2}
-\seccion{Otras actividades}
-Además de estos proyectos, ajusté los módulos de los Popusintes en \textbf{VCV Rack} y aprendí a versionarlos con SemVer, preparé un Excel para organizar la remuneración de la práctica y modelé en OpenSCAD una caja para una cámara con una mini protoboard, para el proyecto de título de Emilia. También participé como apoyo técnico en presentaciones, ensayos y tocatas, y asistí a clases, simposios, congresos y lanzamientos.
+\subseccion{1. Visión general}
+Durante mi práctica también participé en distintas actividades fuera del desarrollo de los proyectos principales. Acompañé a \href{https://github.com/montoyamoraga}{Aarón} en ensayos, tocatas y presentaciones, además de asistir a clases, simposios, congresos y lanzamientos. También tuve la oportunidad de participar en algunas clases impartidas por profesores vinculados a programas de doctorado, lo que me permitió acercarme a otras líneas de investigación y expandir mis lecturas. Estas instancias fueron importantes para conocer otras formas de creación, investigación y pensamiento, y para entender el valor de los espacios donde se comparten y discuten propuestas artísticas.
 
-De esos eventos rescato lo bonito y esperanzador que es ver cómo participan personas que se dan el tiempo y dedican atención activa a escuchar poesía, propuestas o proyectos. Me parece un acto bello y humilde escuchar al otro. Puede sonar algo muy mínimo, pero creo que tiene un enorme valor apoyar y celebrar el trabajo de los demás.
+\subseccion{2. Participación en actividades}
+Entre las actividades en las que participé, una de las más significativas fue el lanzamiento del disco \textit{Subrealistas}, de Hueso Records, en el Centro Cultural GAM. En esa ocasión tuve la oportunidad de tocar junto a Martín Gubbins y \href{https://github.com/montoyamoraga}{Aarón}, participando desde la práctica musical y sonora en un espacio compartido con otros artistas.
+
+También acompañé a \href{https://github.com/montoyamoraga}{Aarón} en distintos ensayos y presentaciones, y asistí a actividades académicas y culturales, como clases, simposios, congresos y lanzamientos. Estas experiencias me permitieron acercarme a otras prácticas, conocer distintas perspectivas y ampliar mis intereses tanto en el ámbito artístico como en el académico.
+
+\end{multicols}
+% Fotos del lanzamiento de Subrealistas en el GAM, del mismo tamaño: antes de presentar y la tocata.
+\setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
+\par\smallskip\noindent
+\begin{minipage}[t]{\anchocol}
+  \centering\fotorecorte{\anchocol}{0.69\anchocol}{1.3333}{0.5}{0.55}{semana-14/imagenes/foto-53.jpg}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Antes de presentar, en el lanzamiento del disco Subrealistas en el GAM.\par}
+\end{minipage}%
+\hspace{\columnsep}%
+\begin{minipage}[t]{\anchocol}
+  \centering\fotorecorte{\anchocol}{0.69\anchocol}{1.5}{0.5}{0.5}{semana-14/imagenes/foto-51.jpg}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Tocata del lanzamiento del disco Subrealistas, de Hueso Records, en el Teatro de Artes Visuales del Centro Cultural GAM.\par}
+\end{minipage}\par\smallskip
+\begin{multicols}{2}
+\subseccion{3. Reflexiones}
+De estas experiencias rescato lo bonito y esperanzador que es encontrarse con personas que se dan el tiempo y dedican su atención a escuchar poesía, propuestas o proyectos. Me parece profundamente valioso ese gesto de detenerse a escuchar al otro, de abrir un espacio para conocer y recibir lo que alguien más tiene para compartir.
+
+Creo que apoyar y celebrar el trabajo de otras personas es una parte importante de construir comunidades. Estas instancias me hicieron valorar aún más los espacios de encuentro, intercambio y escucha que se forman alrededor de las prácticas artísticas y culturales.
 
 \end{multicols}
 \capitulo{Conclusiones}{CONCLUSIONES}{conclusiones}
@@ -491,8 +554,9 @@ Nuevamente, rescato la importancia de trabajar en comunidad, en pequeños grupos
 \item \textbf{\href{https://lav.io/}{lav.io}:} Portafolio de Sam Lavigne, referente por su simpleza, sus vínculos y sus descripciones breves.
 \end{itemize}
 \end{multicols}
-\capitulo{Agradecimientos}{AGRADECIMIENTOS}{agradecimientos}
-\begin{multicols}{2}
-\pendiente{agradecimientos}
-
-\end{multicols}
+% agradecimientos: quitados por el momento, para volver a ponerlos basta con quitar los %
+% \capitulo{Agradecimientos}{AGRADECIMIENTOS}{agradecimientos}
+% \begin{multicols}{2}
+% \pendiente{agradecimientos}
+% 
+% \end{multicols}

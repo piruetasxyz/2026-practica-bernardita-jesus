@@ -1,14 +1,18 @@
 """Genera las páginas de código del informe: todo el código OpenSCAD de las cajas y paneles
-(codigo/codigo-paneles.tex) y del bote (codigo/codigo-bote.tex), cortado en líneas de ANCHO
-caracteres, para mostrarlo como textura.
+(codigo/codigo-paneles.tex), del bote (codigo/codigo-bote.tex) y de la caja de Tacto 48
+(codigo/codigo-tacto48.tex), cortado en líneas de ANCHO
+caracteres (o el ancho propio del proyecto, si su letra es más grande), para mostrarlo como textura.
 Uso (desde informe-practica/latex): python3 codigo/generar-codigo.py"""
 import os
-ANCHO = 58
+ANCHO = 45
+# tacto48 tiene poco código, así que va con letra más grande (\codigoyficha[1.85] en cuerpo.tex) y líneas más cortas
+ANCHO_TACTO48 = 24
 PROYECTOS = [
     ('codigo/popusintes-cajas-paneles', ['comun', 'plantilla', 'grilla', 'ataconso', 'compa', 'envo',
      'noti', 'pane', 'recta', 'relo', 'rerelo', 'secu'], 'codigo/codigo-paneles.tex'),
     ('codigo/bote', ['hardware/bote-v-0-rev-a', 'hardware/bote-v-0-rev-b', 'hardware/bote-v-0-rev-c',
      'hardware/bote-v-0-rev-d', 'hardware/bote-v-0-rev-e'], 'codigo/codigo-bote.tex'),
+    ('codigo/tacto48', ['modelado-caja'], 'codigo/codigo-tacto48.tex', ANCHO_TACTO48),
 ]
 ESC = {'\\': r'\textbackslash{}', '{': r'\{', '}': r'\}', '$': r'\$', '&': r'\&', '#': r'\#',
        '%': r'\%', '_': r'\_', '^': r'\^{}', '~': r'\~{}', ' ': '~'}
@@ -16,7 +20,7 @@ ESC = {'\\': r'\textbackslash{}', '{': r'\{', '}': r'\}', '$': r'\$', '&': r'\&'
 def esc(t):
     return ''.join(ESC.get(c, c) for c in t)
 
-def generar(BASE, ORDEN, SALIDA):
+def generar(BASE, ORDEN, SALIDA, ancho=ANCHO):
     archivos = []
     for d in ORDEN:
         p = os.path.join(BASE, d)
@@ -28,7 +32,8 @@ def generar(BASE, ORDEN, SALIDA):
     lineas_codigo = 0
     out = ['% Generado por codigo/generar-codigo.py: no editar a mano.']
     for f in archivos:
-        out.append(r'\archivocodigo{%s}' % esc(f[len(BASE) + 1:]))
+        # las rutas largas pueden cortarse después de cada / y de cada _
+        out.append(r'\archivocodigo{%s}' % esc(f[len(BASE) + 1:]).replace('/', r'/\allowbreak{}').replace(r'\_', r'\_\allowbreak{}'))
         anterior_vacia = False
         for l in open(f, encoding='utf-8').read().rstrip('\n').split('\n'):
             lineas_codigo += 1
@@ -39,9 +44,9 @@ def generar(BASE, ORDEN, SALIDA):
                 anterior_vacia = True
                 continue
             anterior_vacia = False
-            while len(l) > ANCHO:
-                out.append(r'\lineacodigo{%s}' % esc(l[:ANCHO]))
-                l = l[ANCHO:]
+            while len(l) > ancho:
+                out.append(r'\lineacodigo{%s}' % esc(l[:ancho]))
+                l = l[ancho:]
             out.append(r'\lineacodigo{%s}' % esc(l))
     open(SALIDA, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
     print(SALIDA, len(archivos), 'archivos,', lineas_codigo, 'líneas,', len(out), 'renglones')

@@ -76,7 +76,7 @@
 % proyecto: página nueva con "proyecto #n" en grande y su nombre debajo
 \newcommand{\proyecto}[2]{%
   \clearpage
-  \markboth{proyectos · proyecto \##1}{}%
+  \markboth{proyectos · \MakeLowercase{#2}}{}%
   \addcontentsline{toc}{section}{#2}%
   {\titulos\fontsize{22}{25}\selectfont\color{turquesa} Proyecto \##1\par}
   {\titulossemi\fontsize{12}{15}\selectfont\color{acento}#2\par}
@@ -91,7 +91,7 @@
 % aviso pendiente en naranja, sobre la parte de abajo de una imagen (#2), sin ocupar espacio extra
 \newsavebox{\cajaaviso}
 \newcommand{\conaviso}[2]{\sbox{\cajaaviso}{#2}\leavevmode\rlap{\usebox{\cajaaviso}}%
-  \makebox[\wd\cajaaviso][c]{\raisebox{0.6em}{\colorbox{white}{\scriptsize\pendiente{#1}}}}}
+  \makebox[\wd\cajaaviso][c]{\raisebox{0.6em}{\colorbox{white}{\fontsize{4.6}{5.5}\selectfont\pendiente{#1}}}}}
 
 % figura sin flotar, con su descripción en gris
 \newcommand{\figura}[3][\linewidth]{%
@@ -104,6 +104,7 @@
 
 % ancho de una columna, para filas de fotos fuera de multicols
 \newlength{\anchocol}
+\newlength{\anchotres}
 
 % foto con zoom: muestra un recuadro de alto #1 con la proporción #2 (ancho/alto) del archivo, y dentro
 % la foto ampliada #3 veces, centrada en el punto (#4, #5), en fracciones del ancho y del alto medidas
@@ -137,8 +138,13 @@
   \end{tikzpicture}}
 
 % código como textura: letra diminuta en columnas, con el nombre de cada archivo en acento
-\newcommand{\archivocodigo}[1]{\par\vspace{1pt}\noindent{\fontsize{2.5}{2.9}\selectfont\ttfamily\bfseries\color{acento}#1\par}}
-\newcommand{\lineacodigo}[1]{\par\noindent{\fontsize{1.95}{2.25}\selectfont\ttfamily\color{gris}#1\par}}
+% \escalacodigo agranda la letra del código de un proyecto corto, para que llene la misma altura que los otros
+\newcommand{\escalacodigo}{1}
+\newcommand{\archivocodigo}[1]{\par\vspace{1pt}\noindent{\fontsize{\escalacodigo\dimexpr2.5pt\relax}{\escalacodigo\dimexpr2.9pt\relax}\selectfont\ttfamily\bfseries\color{acento}\raggedright #1\par}}
+\newcommand{\lineacodigo}[1]{\par\noindent{\fontsize{\escalacodigo\dimexpr1.95pt\relax}{\escalacodigo\dimexpr2.25pt\relax}\selectfont\ttfamily\color{gris}#1\par}}
+
+% marco gris fino alrededor de una captura de pantalla, para que su fondo blanco no se pierda en la página
+\newcommand{\marco}[1]{{\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{1.2pt}\fcolorbox{grisclaro}{white}{#1}}}
 
 % figura con altura fija, para que varias fotos queden del mismo alto
 \newcommand{\figuraalto}[3][0.59\linewidth]{%
@@ -149,10 +155,47 @@
     {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape #3\par}
   \end{minipage}\par\smallskip}
 
+% capítulo con título grande y subtítulo, con la misma forma que los proyectos:
+% #2 título, #3 subtítulo, #4 entrada del índice, #5 encabezado de página
+% con [section] como argumento opcional, entra al índice como subentrada (por ejemplo, bajo ENCARGOS)
+\newcommand{\capitulodoble}[5][chapter]{%
+  \clearpage
+  \markboth{#5}{}%
+  \addcontentsline{toc}{#1}{#4}%
+  {\titulos\fontsize{22}{25}\selectfont\color{turquesa}#2\par}
+  {\titulossemi\fontsize{12}{15}\selectfont\color{acento}#3\par}
+  \vspace{0.6cm}}
+
 % ficha de proyecto
 \newenvironment{ficha}{%
   \par\smallskip\noindent\small\renewcommand{\arraystretch}{1.25}%
   \tabularx{\linewidth}{@{}>{\bfseries}p{4.2cm} X@{}}}{\endtabularx\par}
+
+% código del proyecto y, justo debajo, su ficha, en la misma página: todo va dentro de una minipage
+% para que la ficha nunca quede separada del código.
+% [#1] escala de la letra del código (1 por defecto), #2 título del código, #3 descripción,
+% #4 archivo generado por codigo/generar-codigo.py, #5 filas de la ficha.
+% El código ocupa siempre \alturacodigo, para que las fichas de todos los proyectos queden a la misma altura.
+\newlength{\alturacodigo}\setlength{\alturacodigo}{506pt}
+\newcommand{\codigoyficha}[5][1]{%
+  \clearpage
+  \noindent\begin{minipage}{\textwidth}
+    \subseccion{#2}
+    {\scriptsize\color{gris}#3\par}\medskip
+    {\setlength{\parskip}{0pt}\setlength{\columnsep}{0.2cm}\setlength{\lineskiplimit}{-\maxdimen}
+    \renewcommand{\escalacodigo}{#1}%
+    \setbox0=\vbox{\begin{multicols}{8}
+    \input{#4}
+    \end{multicols}}%
+    \nointerlineskip\vbox to \alturacodigo{\box0\vss}}
+    \par\nointerlineskip\vspace{0.8em}
+    \noindent{\color{grisclaro}\rule{\linewidth}{0.6pt}}\par\nointerlineskip
+    \vspace{1em}
+    \subseccion{5. Ficha del proyecto}
+    \begin{ficha}
+    #5
+    \end{ficha}
+  \end{minipage}}
 
 % --- índice
 \addto\captionsspanish{\renewcommand{\contentsname}{Índice}}

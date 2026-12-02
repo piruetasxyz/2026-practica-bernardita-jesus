@@ -51,7 +51,7 @@ Durante el segundo semestre de 2026 realicé mi práctica profesional en Pirueta
 
 La oportunidad de realizar esta práctica surgió después de haber desarrollado un proyecto en conjunto y de haber participado en cursos con \href{https://github.com/montoyamoraga}{Aarón}, instancias en las que fui desarrollando un fuerte interés por los sintetizadores y la síntesis sonora. Este interés continuó creciendo de manera personal, a través de la experimentación y el aprendizaje autónomo. A esto se sumaba mi interés por la academia y la investigación, por lo que realizar mi práctica en Piruetas representaba un cruce entre distintos intereses que han ido orientando mi desarrollo y las decisiones que estoy tomando respecto a mi futuro profesional.
 
-Mi trabajo principal fue diseñar las carcasas de los Popusintes en formato Eurorack, modeladas de forma paramétrica en OpenSCAD. En paralelo diseñé la caja de Tacto 48, un amplificador para micrófono piezoeléctrico, un tipo de micrófono de contacto que capta las vibraciones de la superficie a la que está adherido y las transforma en señales eléctricas. También trabajé en las correcciones y la fabricación del bote, la caja que reúne varios módulos, y armé mi portafolio web.
+Mi trabajo principal fue diseñar las carcasas de los Popusintes en formato Eurorack, modeladas de forma paramétrica en OpenSCAD. En paralelo diseñé la caja de Tacto 48, un amplificador para micrófono piezoeléctrico, un tipo de micrófono de contacto que capta las vibraciones de la superficie a la que está adherido y las transforma en señales eléctricas. También trabajé en las correcciones y la fabricación del \textbf{bote}, la caja en formato Eurorack donde van los paneles de los módulos, que presento en el proyecto \#2, y armé mi portafolio web.
 
 En este informe presento la organización en la que realicé la práctica, su metodología de trabajo y cómo me inserté en ella, el cronograma de los proyectos, el desarrollo de cada uno y mis conclusiones. Entre los principales aprendizajes están el valor del registro y de la iteración como formas de diseñar, la importancia del lenguaje dentro del diseño y el trabajo en comunidad.
 
@@ -142,7 +142,7 @@ La siguiente carta Gantt muestra los proyectos y tareas de la práctica por sema
 \gantttitlelist{1,...,19}{1} \\
 \ganttbar{Inicio y planificación}{1}{2} \\
 \ganttbar{Popusíntesis y entorno de desarrollo}{3}{4} \\
-\ganttbar{Paneles y cajas Eurorack}{3}{8} \\
+\ganttbar{Paneles y cajas Eurorack}{3}{8} \ganttbar{}{14}{14} \ganttbar{}{18}{18} \\
 \ganttbar{Portafolio web}{8}{8} \\
 \ganttbar{Proyectos de apoyo}{9}{9} \\
 \ganttbar{Caja de Tacto 48}{10}{13} \\
@@ -160,19 +160,24 @@ En esta sección presento los proyectos en los que participé durante la prácti
 
 \begin{itemize}
 \item \textbf{Proyecto \#1:} Cajas y paneles de los Popusintes.
-\item \textbf{Proyecto \#2:} Caja de Tacto 48.
-\item \textbf{Proyecto \#3:} Bote v0.1 rev-d.
-\item \textbf{Proyecto \#4:} Portafolio web.
+\item \textbf{Proyecto \#2:} Bote v0.1 rev-d.
+\item \textbf{Proyecto \#3:} Caja de Tacto 48.
 \end{itemize}
+
+Además, como desarrollo personal de herramientas, trabajé en mi portafolio web.
 
 \proyecto{1}{Cajas y paneles de los Popusintes}
 \begin{multicols}{2}
 \subseccion{1. Visión general del proyecto}
-El encargo vino de \href{https://github.com/montoyamoraga}{Aarón}, como parte de su tesis Popusíntesis. Consistía en diseñar las carcasas de los \textbf{Popusintes}, una colección de sintetizadores modulares, en formato \textbf{Eurorack}, para normar las dimensiones, las formas y el lenguaje de los sintetizadores que se producen en Piruetas. Las carcasas debían modelarse con código, para que fueran replicables, modificables y documentadas en español.
+Este fue el proyecto principal de mi práctica y también el más desafiante, porque implicó aprender una nueva forma de modelar y diseñar. Tuve que aprender a trabajar con código en \textbf{OpenSCAD}, utilizando parámetros, constantes y variables para construir modelos que pudieran modificarse y actualizarse desde un mismo código. Esto significó enfrentarme no solo a una nueva herramienta, sino también a una manera distinta de abordar el diseño.
 
-Me hizo mucho sentido con la tesis el valor que le estamos dando al modelado 3D con código, no solo para poder hacerlo escalable, lo cual me parece una promesa muy bella, sino también para tomar la responsabilidad de hacer proyectos replicables, que se puedan modificar y potenciar: la \textbf{permacomputación} como lo contrario de la obsolescencia programada, pura resistencia. También me hizo sentido usar los sintetizadores como un \textbf{instrumento pedagógico}, y facilitar el acceso a hacer ruido y aprender de síntesis, ya que, a veces, solo conocer las posibilidades de aprendizaje puede llegar a ser un privilegio.
+A partir de este proyecto fui desarrollando una metodología de trabajo basada en la investigación, el aprendizaje de herramientas, la experimentación y la iteración. El registro de cada prueba, ajuste y versión fue fundamental para comprender los resultados y tomar decisiones de diseño. Esta forma de trabajo se convirtió en una base para el desarrollo del resto de los proyectos durante mi práctica.
 
-Los módulos de los Popusintes están en distintas etapas de desarrollo. El formato Eurorack establece una altura estándar para los módulos y mide su ancho en \textbf{HP} (Horizontal Pitch), donde cada HP equivale a 5,08 mm. Esto permite definir el espacio que ocupa cada módulo dentro del sistema.
+El encargo vino de \href{https://github.com/montoyamoraga}{Aarón}, como parte de su tesis Popusíntesis. Consistía en diseñar las carcasas de los \textbf{Popusintes}, una colección de sintetizadores modulares en formato \textbf{Eurorack}, para normar las dimensiones, las formas y el lenguaje de los sintetizadores que se producen en Piruetas. Las carcasas debían modelarse con código para que fueran replicables, modificables y documentadas en español.
+
+Me hizo mucho sentido con la tesis el valor que le estamos dando al modelado 3D con código, no solo para poder hacerlo escalable, sino también para tomar la responsabilidad de hacer proyectos replicables, que se puedan modificar y potenciar. La \textbf{permacomputación} como lo contrario de la obsolescencia programada, pura resistencia. También me hizo sentido usar los sintetizadores como un \textbf{instrumento pedagógico} y facilitar el acceso a hacer ruido y aprender de síntesis, ya que, a veces, solo conocer las posibilidades de aprendizaje puede llegar a ser un privilegio.
+
+Los módulos de los Popusintes están en distintas etapas de desarrollo:
 
 \end{multicols}
 \par\medskip{\small\renewcommand{\arraystretch}{1.3}
@@ -195,32 +200,181 @@ En PCB & chufe & Fuente de poder &  \\
 En PCB & chufebu & Bus de poder para los módulos &  \\
 \bottomrule
 \end{tabularx}}\par\medskip
+\raggedcolumns
 \begin{multicols}{2}
 \subseccion{2. Desarrollo}
 Modelé las carcasas de forma \textbf{paramétrica en OpenSCAD}: paneles, cajas y botes que se actualizan desde un mismo código común, con las medidas de cada componente guardadas como constantes. Partí con el panel del módulo Relo, tomando como referencia su versión en VCV Rack, y fui iterando con impresión 3D en la Bambu Lab, utilizando \textbf{PLA} (ácido poliláctico), un material termoplástico que se utiliza como filamento para fabricar las piezas. En cada versión grabé el número de versión en la pieza, para que cada impresión quedara asociada a su código.
 
-\figura{semana-05/imagenes/foto-10.jpeg}{Panel de Relo encajado en su caja: la tolerancia funcionó.}
+\columnbreak
+\vspace*{3pt}
+\par\smallskip\noindent
+\begin{minipage}{\linewidth}
+  \centering\fotorecorte{\linewidth}{0.59\linewidth}{1.685}{0.5}{0.5}{semana-02/imagenes/foto05.jpg}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Primera prueba de OpenSCAD y de materialidad, una PCB en formato Eurorack impresa en PLA.\par}
+\end{minipage}\par\smallskip
 \end{multicols}
-\par\medskip\noindent\resizebox{\textwidth}{!}{\input{figuras/paneles-nombres}}\par\vspace{0.4em}{\centering\scriptsize\color{gris}\itshape Paneles de la versión 0.0.9, en 5 y 10 HP.\par}\medskip
+\flushcolumns
+% Fila de dos fotos fuera de las columnas, para que queden alineadas: mismo alto (0,59 del ancho de columna),
+% una al lado de la otra en la misma línea y con los pies de foto en una segunda línea.
+% La de Relo va recortada a los lados para que quede igual de ancha que la de la izquierda (1600 × 1185,
+% o sea 1,3502): su ancho es 0,59 × 1,3502 = 0,7966 del ancho de columna. Se recorta con tikz.
+\setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
+\par\smallskip\noindent
+\begin{minipage}[t]{\anchocol}
+  \centering\fotorecorte[1.06]{\anchocol}{0.7\anchocol}{1.3499}{0.5}{0.55}{semana-05/imagenes/foto-11.jpeg}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Registro de versiones grabado en las piezas de Relo y Recta.\par}
+\end{minipage}%
+\hspace{\columnsep}%
+\begin{minipage}[t]{\anchocol}
+  \centering\fotorecorte{\anchocol}{0.7\anchocol}{1.5066}{0.5}{0.5}{semana-05/imagenes/foto-10.jpeg}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Panel de Relo encajado en su caja: la tolerancia funcionó.\par}
+\end{minipage}\par\smallskip
+\par\vspace{1.6em}% Fila de dos fotos con el mismo alto que las de arriba (0,59 del ancho de columna): cajas y paneles v0.0.4.
+\par\smallskip\noindent
+\begin{minipage}[t]{\anchocol}
+  \centering\fotorecorte{\anchocol}{0.59\anchocol}{1.9095}{0.5}{0.5}{semana-19/imagenes/foto-44.jpg}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Cajas y paneles v0.0.4 impresos en PLA, con el nombre y la versión grabados en cada panel.\par}
+\end{minipage}%
+\hspace{\columnsep}%
+\begin{minipage}[t]{\anchocol}
+  \centering\fotorecorte{\anchocol}{0.59\anchocol}{1.9095}{0.5}{0.5}{semana-19/imagenes/foto-45.jpg}\par
+  \vspace{0.35em}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Caja y panel de secu, versión v0.0.4.\par}
+\end{minipage}\par\smallskip
+\clearpage
+\noindent\resizebox{\textwidth}{!}{\input{figuras/paneles-nombres}}\par\par\vspace{0.4em}{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Paneles de la versión 0.0.9, en 5 y 10 HP.\par}\medskip
+\vspace{1.4em}
 \begin{multicols}{2}
 \subseccion{3. Fundamentos}
 En las pruebas físicas comprobé que, en los módulos de 4 HP, dos jacks no cabían uno al lado del otro sin dejar un margen demasiado débil. Por eso cambié el ancho de los paneles a \textbf{5 y 10 HP}. También unifiqué las perillas a un solo tamaño, porque se montan sobre el mismo potenciómetro y solo cambia la tapa; además, creo que sería incompatible usar perillas de más de 10 mm de diámetro. Propuse usar potenciómetros de eje tipo D, porque permiten fabricar perillas y tapas propias sin que se desgaste el material en exceso.
 
+
 \subseccion{4. Resultados}
-Llegué a la versión \textbf{0.0.9} de las cajas y paneles, con todos los módulos en 5 y 10 HP. Los cambios quedaron en el código común, así que se aplican a todos los paneles a la vez.
+Llegué a la versión \textbf{0.0.9} de las cajas y paneles, con todos los módulos en 5 y 10 HP. Los cambios quedaron en el código común, así que se aplican a todos los paneles a la vez. Todos los módulos necesarios quedaron modelados e impresos.
 
-\pendiente{impresión de Aarón y del equipo sobre el resultado}
+Luego de que \href{https://github.com/montoyamoraga}{Aarón} encargara una serie de PCB, tenemos dos módulos completamente listos y funcionales, \textbf{atenu} y \textbf{suma}, que se mostrarán en la tesis doctoral para que puedan utilizarse en las pruebas.
 
-\subseccion{5. Ficha del proyecto}
+\href{https://github.com/montoyamoraga}{Aarón} quedó completamente conforme con el resultado, al que él llama estar cumpliendo un sueño: fabricar desde Chile sintetizadores modulares propios, con hardware y software de fuente abierta, de bajo costo y documentados en español, para que cualquier persona pueda construirlos, repararlos y aprender síntesis con ellos.
+
 \end{multicols}
+% Fila de cuatro fotos del mismo alto: atenu (amarillo) y suma (naranjo), en perspectiva y de frente,
+% con zoom; la última con un poco más, para que suma se vea del mismo tamaño que atenu.
+\par\smallskip\noindent
+\fotozoom{0.27\textwidth}{0.7997}{1.4}{0.5}{0.55}{semana-19/imagenes/foto-38.jpg}\hfill
+\fotozoom{0.27\textwidth}{0.75}{1.4}{0.512}{0.494}{semana-19/imagenes/foto-39.jpg}\hfill
+\fotozoom{0.27\textwidth}{0.8002}{1.4}{0.5}{0.53}{semana-19/imagenes/foto-40.jpg}\hfill
+\fotozoom{0.27\textwidth}{0.75}{1.5}{0.497}{0.4875}{semana-19/imagenes/foto-41.jpg}\par
+\vspace{0.35em}
+{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Módulos atenu, en amarillo, y suma, en naranjo, armados con sus paneles impresos en PLA y las perillas unificadas.\par}
+\smallskip
+\clearpage
+\subseccion{Código de las cajas y paneles}
+{\scriptsize\color{gris}Todo el código OpenSCAD de las cajas y paneles de los Popusintes: 46 archivos y 1278 líneas, desde las constantes y piezas comunes hasta el panel de cada módulo.\par}\medskip
+{\setlength{\parskip}{0pt}\setlength{\columnsep}{0.3cm}\setlength{\lineskiplimit}{-\maxdimen}
+\begin{multicols*}{6}
+\input{codigo/codigo-paneles}
+\end{multicols*}}
+\clearpage
+\subseccion{5. Ficha del proyecto}
 \begin{ficha}
 Nombre & Cajas y paneles de los Popusintes \\
 Cliente & Piruetas, proyecto Popusíntesis \\
-Fechas & Julio a septiembre de 2026 \\
+Fechas & Julio a noviembre de 2026 \\
 Autores & Bernardita Jesús Lobo Baeza, Aarón Montoya-Moraga \\
 Realización técnica & OpenSCAD, impresión 3D en PLA (Bambu Lab), Git y GitHub \\
 \end{ficha}
-\proyecto{2}{Caja de Tacto 48}
+\proyecto{2}{Bote v0.1 rev-d}
+\begin{multicols}{2}
+\subseccion{1. Visión general del proyecto}
+El \textbf{bote} es la caja que reúne varios módulos Eurorack de los Popusintes, con rieles para atornillar los paneles. El encargo fue corregir sus dimensiones, su altura y sus perforaciones, e incorporar la fuente de poder \textbf{chufe} y el bus \textbf{chufebu}, diseñados por \href{https://github.com/montoyamoraga}{Aarón} junto a \href{https://github.com/misaaaaaa}{Mati}, para fabricar los botes finales de la tesis de diciembre.
+
+\subseccion{2. Desarrollo}
+Junto a Aarón bajamos la profundidad útil a 60 mm, agregamos postes en el piso para atornillar la fuente y el bus, y subimos los agujeros piloto de los rieles a 2,9 mm, después de imprimir una prueba de agujeros. Yo rediseñé los agujeros del bus de poder en las paredes laterales. El bote fue cambiando revisión a revisión: pasó de 48 HP y 90 mm de profundidad útil a 40 HP y 60 mm, y desde rev-d lleva la fuente y el bus en el piso.
+
+\end{multicols}
+% Renders de la línea temporal de bote del portafolio, con la misma cámara y el mismo encuadre para comparar tamaños.
+\par\smallskip\noindent
+\begin{minipage}[t]{0.19\textwidth}\centering\includegraphics[width=\linewidth]{semana-19/imagenes/captura-37.png}\par\vspace{0.2em}{\scriptsize\color{gris}\vphantom{bdg}rev-a\par}\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.19\textwidth}\centering\includegraphics[width=\linewidth]{semana-19/imagenes/captura-38.png}\par\vspace{0.2em}{\scriptsize\color{gris}\vphantom{bdg}rev-b\par}\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.19\textwidth}\centering\includegraphics[width=\linewidth]{semana-19/imagenes/captura-39.png}\par\vspace{0.2em}{\scriptsize\color{gris}\vphantom{bdg}rev-c\par}\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.19\textwidth}\centering\includegraphics[width=\linewidth]{semana-19/imagenes/captura-40.png}\par\vspace{0.2em}{\scriptsize\color{gris}\vphantom{bdg}rev-d\par}\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.19\textwidth}\centering\includegraphics[width=\linewidth]{semana-19/imagenes/captura-41.png}\par\vspace{0.2em}{\scriptsize\color{gris}\vphantom{bdg}rev-e\par}\end{minipage}\par
+\vspace{0.35em}
+{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Evolución del bote de rev-a a rev-e, en los renders de mi portafolio, con la misma cámara para comparar sus tamaños.\par}
+\smallskip
+% Una de las primeras versiones del bote, centrada; debajo, el render de rev-d antes del cambio y la prueba de pared, del mismo tamaño.
+\setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
+\par\smallskip
+{\centering
+\begin{minipage}[t]{\anchocol}
+  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchocol}{0.5\anchocol}{1.9095}{0.5}{0.5}{semana-19/imagenes/foto-48.jpg}}\par
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Una de las primeras versiones del bote, impresa en PLA, con paneles v0.0.4 montados sobre los rieles.\par}
+\end{minipage}\par}
+\par\medskip\noindent
+\begin{minipage}[t]{\anchocol}
+  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchocol}{0.64\anchocol}{1.4286}{0.5}{0.53}{semana-17/imagenes/captura-27.png}}\par
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote rev-d antes del cambio, con la perforación en media elipse.\par}
+\end{minipage}%
+\hspace{\columnsep}%
+\begin{minipage}[t]{\anchocol}
+  \centering\conaviso{reemplazar por nuevas fotos}{\fotorecorte{\anchocol}{0.64\anchocol}{1.4286}{0.5}{0.53}{semana-17/imagenes/captura-26.png}}\par
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Prueba de pared con la nueva perforación en forma de trapecio.\par}
+\end{minipage}\par\smallskip
+\clearpage
+\begin{multicols}{2}
+\subseccion{3. Fundamentos}
+El bote se imprime con la base sobre la cama, así que el borde de arriba de la perforación queda sin apoyo. El rectángulo dejaba un puente recto largo y la media elipse quedaba en voladizo. Por eso pasé a un \textbf{trapecio} de 70 mm abajo y 35 mm arriba, con los lados a unos 63 grados, que se imprime sin soportes. Antes de imprimir la caja completa, probé la perforación en un tramo de pared.
+
+\subseccion{4. Resultados}
+Compramos filamentos de PLA amarillo, naranja y verde y comenzamos a fabricar los botes finales, uno para cada comisión de la tesis. En ellos montamos la fuente de poder y las entradas para los módulos Eurorack.
+
+\pendiente{opinión del equipo}
+
+\end{multicols}
+\setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
+% Dos fotos del bote final armado (recortadas a la misma proporción que las del osciloscopio).
+\par\smallskip\noindent
+\fotorecorte{\anchocol}{0.45\textwidth}{0.8507}{0.5}{0.5}{semana-19/imagenes/foto-49.jpg}%
+\hspace{\columnsep}%
+\fotorecorte{\anchocol}{0.45\textwidth}{0.846}{0.5}{0.5}{semana-19/imagenes/foto-50.jpg}\par
+\vspace{0.35em}
+{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote final impreso en PLA amarillo, con un módulo VCF de Clacktronics, la fuente chufe y el bus chufebu montados.\par}
+\smallskip
+% Dos fotos del mismo alto: el bote funcionando, probado con el osciloscopio.
+\par\medskip\noindent
+\makebox[\anchocol][c]{\includegraphics[angle=90,width=\anchocol]{semana-19/imagenes/foto-42.jpg}}%
+\hspace{\columnsep}%
+\makebox[\anchocol][c]{\includegraphics[angle=90,width=\anchocol]{semana-19/imagenes/foto-43.jpg}}\par
+\vspace{0.35em}
+{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote impreso en PLA amarillo, con el módulo suma, la fuente chufe y el bus chufebu conectados, probando la señal en un osciloscopio.\par}
+\smallskip
+\clearpage
+\subseccion{Código del bote}
+{\scriptsize\color{gris}Todo el código OpenSCAD del bote: 17 archivos y 1199 líneas, con las cinco revisiones de la caja, de rev-a a rev-e, y las pruebas de agujeros y de pared.\par}\medskip
+{\setlength{\parskip}{0pt}\setlength{\columnsep}{0.3cm}\setlength{\lineskiplimit}{-\maxdimen}
+\begin{multicols*}{6}
+\input{codigo/codigo-bote}
+\end{multicols*}}
+\clearpage
+\begin{multicols}{2}
+\subseccion{5. Ficha del proyecto}
+\end{multicols}
+\begin{ficha}
+Nombre & Bote v0.1 rev-d \\
+Cliente & Piruetas, proyecto Popusíntesis \\
+Fechas & Noviembre de 2026 \\
+Autores & Aarón Montoya-Moraga, Bernardita Jesús Lobo Baeza \\
+Realización técnica & OpenSCAD, impresión 3D en PLA, PCB chufe y chufebu \\
+\end{ficha}
+\proyecto{3}{Caja de Tacto 48}
 \begin{multicols}{2}
 \subseccion{1. Visión general del proyecto}
 \textbf{Tacto 48} es un amplificador para micrófono piezoeléctrico. El encargo consistía en diseñar su caja, con un conector XLR y un \textbf{jack TS} (Tip-Sleeve), un conector de audio de 3,5 mm con dos contactos, la punta y la manga, en un formato tipo pedal, como una caja de aluminio Hammond 1590A.
@@ -228,6 +382,10 @@ Realización técnica & OpenSCAD, impresión 3D en PLA (Bambu Lab), Git y GitHub
 \subseccion{2. Desarrollo}
 Primero diseñé una caja impresa en 3D, la versión \textbf{v0.0.1}, para probar que los conectores calzaran. Después pasé a la caja de aluminio 1590A. Antes de diagramar dónde debía ir cada elemento, desarmé un pedal para ver otras soluciones de diseño que han tomado algunas marcas al usar cajas Hammond. Como la caja viene armada, diseñé \textbf{guías impresas en 3D} para marcar y perforar sus extremos, y las fui corrigiendo hasta la versión \textbf{v0.0.4}.
 
+\end{multicols}
+\figura[\textwidth]{foto-34-fondo-negro.jpg}{Tapas impresas de Tacto 48, versión v0.0.1, con el conector XLR y el jack.}
+\begin{multicols}{2}
+\figura{semana-13/imagenes/foto-35.jpg}{Guías de las versiones v0.0.2 y v0.0.3, con sus discos del XLR.}
 \figura{semana-13/imagenes/foto-36.jpg}{Guías de la versión v0.0.4 junto a la caja de aluminio ya perforada.}
 \subseccion{3. Fundamentos}
 El corte láser CO2, el que hay en la universidad, no corta aluminio, y la caja ya viene armada, así que no se puede cortar en una cortadora plana. Por eso opté por perforar con taladro, con guías impresas que abrazan la caja para que no se mueva. Separé las guías en una para marcar y otra para perforar, agregué discos para marcar el centro de las perforaciones grandes y subí la tolerancia de 0,2 a 0,4 mm, porque las guías no calzaban bien en la caja.
@@ -247,45 +405,18 @@ Fechas & Septiembre y octubre de 2026 \\
 Autores & Bernardita Jesús Lobo Baeza; diseño de la placa: Matías Serrano y Aarón Montoya-Moraga \\
 Realización técnica & OpenSCAD, impresión 3D en PLA, caja de aluminio Hammond 1590A, taladro y brocas \\
 \end{ficha}
-\proyecto{3}{Bote v0.1 rev-d}
+\clearpage
+\markboth{proyectos · desarrollo personal de herramientas}{}%
+\addcontentsline{toc}{section}{Desarrollo personal de herramientas}%
 \begin{multicols}{2}
-\subseccion{1. Visión general del proyecto}
-El \textbf{bote} es la caja que reúne varios módulos Eurorack de los Popusintes, con rieles para atornillar los paneles. El encargo fue corregir sus dimensiones, su altura y sus perforaciones, e incorporar la fuente de poder \textbf{chufe} y el bus \textbf{chufebu}, diseñados por \href{https://github.com/montoyamoraga}{Aarón} junto a \href{https://github.com/misaaaaaa}{Mati}, para fabricar los botes finales de la tesis de diciembre.
-
-\subseccion{2. Desarrollo}
-Junto a Aarón bajamos la profundidad útil a 60 mm, agregamos postes en el piso para atornillar la fuente y el bus, y subimos los agujeros piloto de los rieles a 2,9 mm, después de imprimir una prueba de agujeros. Yo rediseñé los agujeros del bus de poder en las paredes laterales.
-
-\figura{semana-17/imagenes/captura-26.png}{Prueba de pared con la nueva perforación en forma de trapecio.}
-\subseccion{3. Fundamentos}
-El bote se imprime con la base sobre la cama, así que el borde de arriba de la perforación queda sin apoyo. El rectángulo dejaba un puente recto largo y la media elipse quedaba en voladizo. Por eso pasé a un \textbf{trapecio} de 70 mm abajo y 35 mm arriba, con los lados a unos 63 grados, que se imprime sin soportes. Antes de imprimir la caja completa, probé la perforación en un tramo de pared.
-
-\subseccion{4. Resultados}
-Compramos filamentos de PLA amarillo, naranja y verde y comenzamos a fabricar los botes finales, uno para cada comisión de la tesis. En ellos montamos la fuente de poder y las entradas para los módulos Eurorack.
-
-\figura{semana-18/imagenes/captura-29.png}{Bote v0.1 rev-d con la fuente chufe y el bus chufebu montados.}
-\pendiente{fotos de los botes impresos y opinión del equipo}
-
-\subseccion{5. Ficha del proyecto}
-\end{multicols}
-\begin{ficha}
-Nombre & Bote v0.1 rev-d \\
-Cliente & Piruetas, proyecto Popusíntesis \\
-Fechas & Noviembre de 2026 \\
-Autores & Aarón Montoya-Moraga, Bernardita Jesús Lobo Baeza \\
-Realización técnica & OpenSCAD, impresión 3D en PLA, PCB chufe y chufebu \\
-\end{ficha}
-\proyecto{4}{Portafolio web}
-\begin{multicols}{2}
-\subseccion{1. Visión general del proyecto}
+\seccion{Desarrollo personal de herramientas}
+\subseccion{Portafolio web}
 \href{https://github.com/montoyamoraga}{Aarón} me encargó trabajar en mi \textbf{portafolio}, ya que es necesario para postular a cualquier trabajo o ayudantía y para mostrar mis proyectos.
 
-\subseccion{2. Desarrollo y fundamentos}
 Hice una selección de proyectos de los que tenía buenos registros; por experiencia, nuevamente reitero que el registro es importante en un proceso artístico y creativo. Tomé como referente la web de lav.io, por sus previsualizaciones de los proyectos, su simpleza, que todo funciona como vínculo y que las descripciones son breves. Armé una web con tres secciones: Proyectos, Docencia y Sobre mí.
 
-\subseccion{3. Resultados}
 \pendiente{resultado del portafolio y su link}
 
-\subseccion{4. Ficha del proyecto}
 \end{multicols}
 \begin{ficha}
 Nombre & Portafolio web \\
@@ -364,14 +495,4 @@ Nuevamente, rescato la importancia de trabajar en comunidad, en pequeños grupos
 \begin{multicols}{2}
 \pendiente{agradecimientos}
 
-\end{multicols}
-\capitulo{Anexo: registro fotográfico}{ANEXO: REGISTRO FOTOGRÁFICO}{anexo: registro fotográfico}
-\begin{multicols}{2}
-\figura{semana-02/imagenes/foto05.jpg}{Semana 02: primera prueba de OpenSCAD y de materialidad, una PCB en formato Eurorack impresa en PLA.}
-\figura{semana-05/imagenes/foto-11.jpeg}{Semana 05: registro de versiones grabado en las piezas de Relo y Recta.}
-\end{multicols}
-\figura[\textwidth]{semana-11/imagenes/foto-34.jpg}{Semana 11: tapas impresas de Tacto 48, versión v0.0.1, con el conector XLR y el jack.}
-\begin{multicols}{2}
-\figura{semana-13/imagenes/foto-35.jpg}{Semana 13: guías de las versiones v0.0.2 y v0.0.3, con sus discos del XLR.}
-\figura{semana-17/imagenes/captura-27.png}{Semana 17: bote rev-d antes del cambio, con la perforación en media elipse.}
 \end{multicols}

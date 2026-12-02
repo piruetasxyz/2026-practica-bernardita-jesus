@@ -4,12 +4,60 @@
 
 | Fecha      | Día      | Temas                                                | Lugar     | Horas día / hora semana |
 | :--------- | :------- | :--------------------------------------------------- | :-------- | :---------------------- |
-| 2026-11-30 | Lunes    |                                                      |           | 000 / 000               |
+| 2026-11-30 | Lunes    | Visualizaciones de Tacto 48, bote y paneles, Registro fotográfico |           | 007 / 007               |
 | 2026-12-01 | Martes   |                                                      |           | 000 / 000               |
 | 2026-12-03 | Jueves   |                                                      |           | 000 / 000               |
 | 2026-12-04 | Viernes  |                                                      |           | 000 / 000               |
 | 2026-12-05 | Sábado   |                                                      |           | 000 / 000               |
 | 2026-12-06 | Domingo  |                                                      |           | 000 / 000               |
+
+## Visualizaciones para el portafolio
+
+Hice **renders 3D** de los paneles, del bote y de Tacto 48 para agregarlos a mi **[portafolio](https://github.com/Bernardita-Jesus/portafolio)**. Los modelos se ven en un **visualizador 3D** dentro de la web, donde se pueden rotar y acercar, y se ven los componentes que van dentro: las placas, las perillas, los jacks, y en el bote, la fuente **chufe** y el bus **chufebu**.
+
+En la siguiente captura se puede ver la página de cajas y paneles de mi portafolio, con el bote y los módulos atenu y suma montados en el visualizador 3D.
+
+![captura](./imagenes/captura-36.png)
+
+## Evolución del bote en renders
+
+En mi portafolio, el bote se ve en una **línea temporal** con sus cinco revisiones, de **rev-a** a **rev-e**, siempre con la misma cámara y a la misma distancia, para comparar sus tamaños. El bote pasó de 48 HP y 90 mm de profundidad útil a 40 HP y 60 mm, y desde **rev-d** lleva la fuente **chufe** y el bus **chufebu** atornillados en el piso.
+
+En las siguientes capturas se puede ver cada revisión del bote, de rev-a a rev-e.
+
+![captura](./imagenes/captura-37.png)
+
+![captura](./imagenes/captura-38.png)
+
+![captura](./imagenes/captura-39.png)
+
+![captura](./imagenes/captura-40.png)
+
+![captura](./imagenes/captura-41.png)
+
+## Registro fotográfico de los módulos y el bote
+
+Fotografié los dos módulos que quedaron completamente listos y funcionales, **atenu** y **suma**, armados con sus paneles impresos en PLA y las perillas unificadas.
+
+En las siguientes fotos se puede ver el módulo **atenu**, en amarillo, en perspectiva y de frente.
+
+![foto](./imagenes/foto-38.jpg)
+
+![foto](./imagenes/foto-39.jpg)
+
+En las siguientes fotos se puede ver el módulo **suma**, en naranjo, en perspectiva y de frente.
+
+![foto](./imagenes/foto-40.jpg)
+
+![foto](./imagenes/foto-41.jpg)
+
+También fotografié un **bote** impreso en PLA amarillo, con el módulo suma, la fuente **chufe** y el bus **chufebu** conectados, mientras probábamos la señal en un osciloscopio.
+
+En las siguientes fotos se puede ver el bote armado junto al osciloscopio, desde dos ángulos.
+
+![foto](./imagenes/foto-42.jpg)
+
+![foto](./imagenes/foto-43.jpg)
 
 ## Informe de práctica
 
@@ -67,7 +115,9 @@ Mi trabajo principal fue diseñar las carcasas de los **Popusintes** en formato 
 
 Además está **grilla**, un panel de referencia en 5 y 10 HP que uso para probar las medidas, y el atenuador de dos canales **atenu**, que tiene su propio repositorio.
 
-Semanas: [03](../semana-03/README.md), [05](../semana-05/README.md), [06](../semana-06/README.md), [07](../semana-07/README.md), [08](../semana-08/README.md).
+En la semana 18 montamos los paneles impresos en los módulos, y quedaron completamente listos y funcionales **atenu** y **suma**.
+
+Semanas: [03](../semana-03/README.md), [05](../semana-05/README.md), [06](../semana-06/README.md), [07](../semana-07/README.md), [08](../semana-08/README.md), [14](../semana-14/README.md), [18](../semana-18/README.md).
 
 ### Portafolio web
 

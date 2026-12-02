@@ -88,13 +88,65 @@
 % texto pendiente de completar
 \newcommand{\pendiente}[1]{{\color{pendiente}\bfseries[Pendiente: #1]}}
 
+% aviso pendiente en naranja, sobre la parte de abajo de una imagen (#2), sin ocupar espacio extra
+\newsavebox{\cajaaviso}
+\newcommand{\conaviso}[2]{\sbox{\cajaaviso}{#2}\leavevmode\rlap{\usebox{\cajaaviso}}%
+  \makebox[\wd\cajaaviso][c]{\raisebox{0.6em}{\colorbox{white}{\scriptsize\pendiente{#1}}}}}
+
 % figura sin flotar, con su descripción en gris
 \newcommand{\figura}[3][\linewidth]{%
   \par\smallskip\noindent
   \begin{minipage}{#1}
     \centering\includegraphics[width=\linewidth,height=0.36\textheight,keepaspectratio]{#2}\par
     \vspace{0.35em}
-    {\scriptsize\color{gris}\itshape #3\par}
+    {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape #3\par}
+  \end{minipage}\par\smallskip}
+
+% ancho de una columna, para filas de fotos fuera de multicols
+\newlength{\anchocol}
+
+% foto con zoom: muestra un recuadro de alto #1 con la proporción #2 (ancho/alto) del archivo, y dentro
+% la foto ampliada #3 veces, centrada en el punto (#4, #5), en fracciones del ancho y del alto medidas
+% desde arriba a la izquierda. Se recorta con tikz, sin depender de la resolución del archivo.
+\newlength{\fzh}\newlength{\fzw}\newlength{\fzdx}\newlength{\fzdy}
+\newcommand{\fotozoom}[6]{%
+  \setlength{\fzh}{#1}%
+  \setlength{\fzw}{#2\fzh}%
+  \pgfmathsetlength{\fzdx}{(#4-0.5)*#3*\fzw}%
+  \pgfmathsetlength{\fzdy}{(0.5-#5)*#3*\fzh}%
+  \begin{tikzpicture}
+    \useasboundingbox (\fzdx-0.5\fzw, \fzdy-0.5\fzh) rectangle (\fzdx+0.5\fzw, \fzdy+0.5\fzh);
+    \clip (\fzdx-0.5\fzw, \fzdy-0.5\fzh) rectangle (\fzdx+0.5\fzw, \fzdy+0.5\fzh);
+    \node[inner sep=0pt] at (0, 0) {\includegraphics[height=#3\fzh]{#6}};
+  \end{tikzpicture}}
+
+% foto recortada a un recuadro de ancho #2 y alto #3: la foto (proporción ancho/alto #4) se escala para cubrir
+% el recuadro, con un zoom opcional #1 (1 por defecto), y se centra en el punto (#5, #6), en fracciones del ancho
+% y del alto medidas desde arriba a la izquierda.
+\newlength{\frw}\newlength{\frh}\newlength{\frih}\newlength{\friw}\newlength{\frdx}\newlength{\frdy}
+\newcommand{\fotorecorte}[7][1]{%
+  \setlength{\frw}{#2}\setlength{\frh}{#3}%
+  \pgfmathsetlength{\frih}{max(\frh, \frw/#4)*#1}%
+  \pgfmathsetlength{\friw}{#4*\frih}%
+  \pgfmathsetlength{\frdx}{(#5-0.5)*\friw}%
+  \pgfmathsetlength{\frdy}{(0.5-#6)*\frih}%
+  \begin{tikzpicture}
+    \useasboundingbox (\frdx-0.5\frw, \frdy-0.5\frh) rectangle (\frdx+0.5\frw, \frdy+0.5\frh);
+    \clip (\frdx-0.5\frw, \frdy-0.5\frh) rectangle (\frdx+0.5\frw, \frdy+0.5\frh);
+    \node[inner sep=0pt] at (0, 0) {\includegraphics[height=\frih]{#7}};
+  \end{tikzpicture}}
+
+% código como textura: letra diminuta en columnas, con el nombre de cada archivo en acento
+\newcommand{\archivocodigo}[1]{\par\vspace{1pt}\noindent{\fontsize{2.5}{2.9}\selectfont\ttfamily\bfseries\color{acento}#1\par}}
+\newcommand{\lineacodigo}[1]{\par\noindent{\fontsize{1.95}{2.25}\selectfont\ttfamily\color{gris}#1\par}}
+
+% figura con altura fija, para que varias fotos queden del mismo alto
+\newcommand{\figuraalto}[3][0.59\linewidth]{%
+  \par\smallskip\noindent
+  \begin{minipage}{\linewidth}
+    \centering\includegraphics[height=#1]{#2}\par
+    \vspace{0.35em}
+    {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape #3\par}
   \end{minipage}\par\smallskip}
 
 % ficha de proyecto

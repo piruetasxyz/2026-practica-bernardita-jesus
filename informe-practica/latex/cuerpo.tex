@@ -4,8 +4,6 @@ A continuación defino los términos que uso a lo largo de este informe: concept
 
 \textbf{Bambu Lab:} Marca de la impresora 3D con la que imprimí las piezas de la práctica. Sus piezas se preparan en el programa Bambu Studio.
 
-\textbf{Bote:} Caja de los Popusintes que reúne varios módulos Eurorack, con rieles para atornillar los paneles.
-
 \textbf{Bus de poder:} Placa que distribuye la energía de la fuente de poder a los módulos de un sintetizador modular, a través de conectores.
 
 \textbf{Código abierto:} Proyecto cuyo código o diseño está disponible públicamente para que cualquiera pueda usarlo, estudiarlo, modificarlo y compartirlo.
@@ -18,17 +16,11 @@ A continuación defino los términos que uso a lo largo de este informe: concept
 
 \textbf{GitHub:} Plataforma en la nube donde se guardan los repositorios de Git. Permite colaborar en proyectos y publicar el código de forma abierta.
 
-\textbf{HP (Horizontal Pitch):} Unidad de ancho del formato Eurorack. Cada HP mide 5,08 mm.
-
-\textbf{Jack TS:} Conector de audio de dos contactos, punta (tip) y manga (sleeve). En los módulos Eurorack se usa el de 3,5 mm.
-
 \textbf{KiCad:} Programa de código abierto para diseñar circuitos y placas electrónicas (PCB).
 
 \textbf{Luthería electrónica:} Oficio de diseñar, fabricar y reparar instrumentos musicales electrónicos.
 
 \textbf{Markdown:} Lenguaje simple para dar formato a textos, con el que escribí el registro de cada semana de la práctica.
-
-\textbf{Micrófono piezoeléctrico:} Micrófono de contacto que capta las vibraciones de la superficie sobre la que está pegado.
 
 \textbf{Modelado paramétrico:} Forma de modelar en la que las medidas de una pieza se definen con parámetros. Al cambiar un parámetro, el modelo se actualiza solo.
 
@@ -39,8 +31,6 @@ A continuación defino los términos que uso a lo largo de este informe: concept
 \textbf{PCB (Printed Circuit Board):} Placa de circuito impreso, donde se sueldan y conectan los componentes electrónicos.
 
 \textbf{Permacomputación:} Práctica que busca que la tecnología dure, se pueda reparar y se adapte a pocos recursos, como lo contrario de la obsolescencia programada.
-
-\textbf{PLA:} Plástico biodegradable que se usa como filamento en la impresión 3D.
 
 \textbf{Popusintes:} Colección de sintetizadores modulares del proyecto Popusíntesis, en formato Eurorack y en su versión virtual en VCV Rack.
 
@@ -57,11 +47,11 @@ A continuación defino los términos que uso a lo largo de este informe: concept
 \end{multicols}
 \capitulo{Introducción}{INTRODUCCIÓN}{introducción}
 \begin{multicols}{2}
-Durante el segundo semestre de 2026 realicé mi práctica profesional en Piruetas (piruetas SpA), un estudio de arte electrónico y computacional, como apoyo en el proyecto de tesis \textbf{Popusíntesis}, que busca popularizar la síntesis sonora a través de hardware y software de fuente abierta, de bajo costo y documentado en español. En total dediqué 305 horas, entre el LID, República 180, mi casa y distintas salidas a terreno.
+Durante el segundo semestre de 2026 realicé mi práctica profesional en Piruetas (Piruetas SpA), un estudio de arte electrónico y computacional, como apoyo en el proyecto de tesis \textbf{Popusíntesis}, que busca popularizar la síntesis sonora a través de hardware y software de fuente abierta, de bajo costo y documentado en español. En total dediqué 320 horas, entre el LID, República 180, mi casa y distintas salidas a terreno.
 
-\pendiente{cómo conseguí la práctica}
+La oportunidad de realizar esta práctica surgió después de haber desarrollado un proyecto en conjunto y de haber participado en cursos con \href{https://github.com/montoyamoraga}{Aarón}, instancias en las que fui desarrollando un fuerte interés por los sintetizadores y la síntesis sonora. Este interés continuó creciendo de manera personal, a través de la experimentación y el aprendizaje autónomo. A esto se sumaba mi interés por la academia y la investigación, por lo que realizar mi práctica en Piruetas representaba un cruce entre distintos intereses que han ido orientando mi desarrollo y las decisiones que estoy tomando respecto a mi futuro profesional.
 
-Mi trabajo principal fue diseñar las carcasas de los Popusintes en formato Eurorack, modeladas de forma paramétrica en OpenSCAD. En paralelo diseñé la caja de Tacto 48, un amplificador para micrófono piezoeléctrico, trabajé en las correcciones y la fabricación del bote, la caja que reúne varios módulos, y armé mi portafolio web.
+Mi trabajo principal fue diseñar las carcasas de los Popusintes en formato Eurorack, modeladas de forma paramétrica en OpenSCAD. En paralelo diseñé la caja de Tacto 48, un amplificador para micrófono piezoeléctrico, un tipo de micrófono de contacto que capta las vibraciones de la superficie a la que está adherido y las transforma en señales eléctricas. También trabajé en las correcciones y la fabricación del bote, la caja que reúne varios módulos, y armé mi portafolio web.
 
 En este informe presento la organización en la que realicé la práctica, su metodología de trabajo y cómo me inserté en ella, el cronograma de los proyectos, el desarrollo de cada uno y mis conclusiones. Entre los principales aprendizajes están el valor del registro y de la iteración como formas de diseñar, la importancia del lenguaje dentro del diseño y el trabajo en comunidad.
 
@@ -166,10 +156,15 @@ Las horas por semana están en la tabla "Distribución de trabajo" del \href{htt
 
 \end{multicols}
 \capitulo{Proyectos}{PROYECTOS}{proyectos}
-\begin{multicols}{2}
 En esta sección presento los proyectos en los que participé durante la práctica. Para cada uno describo el encargo, cómo lo desarrollé, los fundamentos de las decisiones de diseño, los resultados y su ficha.
 
-\end{multicols}
+\begin{itemize}
+\item \textbf{Proyecto \#1:} Cajas y paneles de los Popusintes.
+\item \textbf{Proyecto \#2:} Caja de Tacto 48.
+\item \textbf{Proyecto \#3:} Bote v0.1 rev-d.
+\item \textbf{Proyecto \#4:} Portafolio web.
+\end{itemize}
+
 \proyecto{1}{Cajas y paneles de los Popusintes}
 \begin{multicols}{2}
 \subseccion{1. Visión general del proyecto}
@@ -177,7 +172,7 @@ El encargo vino de \href{https://github.com/montoyamoraga}{Aarón}, como parte d
 
 Me hizo mucho sentido con la tesis el valor que le estamos dando al modelado 3D con código, no solo para poder hacerlo escalable, lo cual me parece una promesa muy bella, sino también para tomar la responsabilidad de hacer proyectos replicables, que se puedan modificar y potenciar: la \textbf{permacomputación} como lo contrario de la obsolescencia programada, pura resistencia. También me hizo sentido usar los sintetizadores como un \textbf{instrumento pedagógico}, y facilitar el acceso a hacer ruido y aprender de síntesis, ya que, a veces, solo conocer las posibilidades de aprendizaje puede llegar a ser un privilegio.
 
-Los módulos de los Popusintes están en distintas etapas de desarrollo:
+Los módulos de los Popusintes están en distintas etapas de desarrollo. El formato Eurorack establece una altura estándar para los módulos y mide su ancho en \textbf{HP} (Horizontal Pitch), donde cada HP equivale a 5,08 mm. Esto permite definir el espacio que ocupa cada módulo dentro del sistema.
 
 \end{multicols}
 \par\medskip{\small\renewcommand{\arraystretch}{1.3}
@@ -202,7 +197,7 @@ En PCB & chufebu & Bus de poder para los módulos &  \\
 \end{tabularx}}\par\medskip
 \begin{multicols}{2}
 \subseccion{2. Desarrollo}
-Modelé las carcasas de forma \textbf{paramétrica en OpenSCAD}: paneles, cajas y botes que se actualizan desde un mismo código común, con las medidas de cada componente guardadas como constantes. Partí con el panel del módulo Relo, tomando como referencia su versión en VCV Rack, y fui iterando con impresión 3D en la Bambu Lab. En cada versión grabé el número de versión en la pieza, para que cada impresión quedara asociada a su código.
+Modelé las carcasas de forma \textbf{paramétrica en OpenSCAD}: paneles, cajas y botes que se actualizan desde un mismo código común, con las medidas de cada componente guardadas como constantes. Partí con el panel del módulo Relo, tomando como referencia su versión en VCV Rack, y fui iterando con impresión 3D en la Bambu Lab, utilizando \textbf{PLA} (ácido poliláctico), un material termoplástico que se utiliza como filamento para fabricar las piezas. En cada versión grabé el número de versión en la pieza, para que cada impresión quedara asociada a su código.
 
 \figura{semana-05/imagenes/foto-10.jpeg}{Panel de Relo encajado en su caja: la tolerancia funcionó.}
 \end{multicols}
@@ -228,7 +223,7 @@ Realización técnica & OpenSCAD, impresión 3D en PLA (Bambu Lab), Git y GitHub
 \proyecto{2}{Caja de Tacto 48}
 \begin{multicols}{2}
 \subseccion{1. Visión general del proyecto}
-\textbf{Tacto 48} es un amplificador para micrófono piezoeléctrico. El encargo consistía en diseñar su caja, con un conector XLR y un jack TS, en un formato tipo pedal, como una caja de aluminio Hammond 1590A.
+\textbf{Tacto 48} es un amplificador para micrófono piezoeléctrico. El encargo consistía en diseñar su caja, con un conector XLR y un \textbf{jack TS} (Tip-Sleeve), un conector de audio de 3,5 mm con dos contactos, la punta y la manga, en un formato tipo pedal, como una caja de aluminio Hammond 1590A.
 
 \subseccion{2. Desarrollo}
 Primero diseñé una caja impresa en 3D, la versión \textbf{v0.0.1}, para probar que los conectores calzaran. Después pasé a la caja de aluminio 1590A. Antes de diagramar dónde debía ir cada elemento, desarmé un pedal para ver otras soluciones de diseño que han tomado algunas marcas al usar cajas Hammond. Como la caja viene armada, diseñé \textbf{guías impresas en 3D} para marcar y perforar sus extremos, y las fui corrigiendo hasta la versión \textbf{v0.0.4}.

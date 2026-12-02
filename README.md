@@ -28,6 +28,6 @@ Desarrollo de carcasas para sintetizadores modulares en formato Eurorack, modela
 | [15](./semana-15/) | 11-02 lun  | Organización cierre de práctica              | 007 / 277              |
 | [16](./semana-16/) | 11-09 lun  |                                              | 008 / 285              |
 | [17](./semana-17/) | 11-16 lun  | OpenSCAD, Fabricación, Impresión 3D, Informe de práctica, Organización general | 010 / 295              |
-| [18](./semana-18/) | 11-23 lun  | Registro, Fabricación, Informe de práctica   | 010 / 305              |
-| [19](./semana-19/) | 11-30 lun  |                                              | 000 / 000              |
-| **Total**          |            |                                              | **305**                |
+| [18](./semana-18/) | 11-23 lun  | Registro, Fabricación, Visualizaciones, Informe de práctica | 018 / 313              |
+| [19](./semana-19/) | 11-30 lun  | Visualizaciones                              | 007 / 320              |
+| **Total**          |            |                                              | **320**                |

@@ -5,7 +5,8 @@
 | Fecha      | Día      | Temas                                                | Lugar     | Horas día / hora semana |
 | :--------- | :------- | :--------------------------------------------------- | :-------- | :---------------------- |
 | 2026-11-23 | Lunes    | Registro, Fabricación                                | LID       | 006 / 006               |
-| 2026-11-29 | Domingo  | Informe de práctica                                  |           | 004 / 010               |
+| 2026-11-28 | Sábado   | Visualizaciones de Tacto 48, bote y paneles          |           | 008 / 014               |
+| 2026-11-29 | Domingo  | Informe de práctica                                  |           | 004 / 018               |
 
 ## Montaje de los botes
 

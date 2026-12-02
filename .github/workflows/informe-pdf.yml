@@ -54,3 +54,48 @@ jobs:
         with:
           name: informe-practica
           path: informe-practica/latex/informe-practica.pdf
+
+      - name: Preparar sitio
+        run: |
+          mkdir sitio
+          cp informe-practica.pdf sitio/informe-practica.pdf
+
+          cat > sitio/index.html << 'EOF'
+          <!DOCTYPE html>
+          <html lang="es">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Bernardita Jesús - informe de práctica</title>
+            <style>
+              body { font-family: sans-serif; margin: 2rem; }
+              a { display: block; margin-bottom: 0.5rem; }
+            </style>
+          </head>
+          <body>
+            <h1>Bernardita Jesús - informe de práctica</h1>
+            <a href="informe-practica.pdf">informe de práctica (PDF)</a>
+          </body>
+          </html>
+          EOF
+
+      - name: Subir sitio para GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: informe-practica/latex/sitio
+
+  publicar:
+    needs: compilar
+    # solo en el repositorio principal, no en los forks
+    if: github.repository == 'piruetasxyz/2026-practica-bernardita-jesus'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - name: Publicar en GitHub Pages
+        id: despliegue
+        uses: actions/deploy-pages@v4

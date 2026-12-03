@@ -1,5 +1,5 @@
 """Genera las páginas de código del informe: todo el código OpenSCAD de las cajas y paneles
-(codigo/codigo-paneles.tex), del bote (codigo/codigo-bote.tex) y de la caja de Tacto 48
+(codigo/codigo-paneles.tex), del bote (codigo/codigo-bote.tex) y de la carcasa de tacto48
 (codigo/codigo-tacto48.tex), cortado en líneas de ANCHO
 caracteres (o el ancho propio del proyecto, si su letra es más grande), para mostrarlo como textura.
 Uso (desde informe-practica/latex): python3 codigo/generar-codigo.py"""

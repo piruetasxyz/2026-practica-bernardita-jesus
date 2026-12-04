@@ -1,73 +1,80 @@
 \capitulo{Glosario}{GLOSARIO}{glosario}
+{\setlength{\parskip}{0.55em}% entradas un poco más juntas, para que el glosario quepa en una página
 \begin{multicols}{2}
 A continuación defino los términos que uso a lo largo de este informe: conceptos, herramientas y características que me fueron útiles durante mi práctica profesional.
 
-\textbf{Bambu Lab:} Marca de la impresora 3D con la que imprimí las piezas de la práctica. Sus piezas se preparan en el programa Bambu Studio.
+\textbf{Bambu Lab:} Marca de la impresora 3D con la que imprimí las piezas de la práctica, y del software slicer donde se preparan, Bambu Studio.
 
-\textbf{Bus de poder:} Placa que distribuye la energía de la fuente de poder a los módulos de un sintetizador modular, a través de conectores.
+\textbf{Bus de poder:} Placa que distribuye la energía de una fuente de poder a los módulos de un sintetizador modular, a través de conectores.
 
-\textbf{Código abierto:} Proyecto cuyo código o diseño está disponible públicamente para que cualquiera pueda usarlo, estudiarlo, modificarlo y compartirlo.
+\textbf{Control de versiones:} Registro de los cambios de un proyecto a lo largo del tiempo, que permite revisar su historial y saber qué cambió en cada versión.
 
-\textbf{Control de versiones:} Registro de los cambios de un proyecto a lo largo del tiempo, que permite volver a versiones anteriores y saber qué cambió en cada una.
+\textbf{Eurorack:} Formato de sintetizadores modulares. Los módulos miden 128,5 mm de alto y su ancho se mide en HP, así que pueden convivir módulos de distintas marcas.
 
-\textbf{Eurorack:} Formato estándar de sintetizadores modulares. Los módulos miden 128,5 mm de alto y su ancho se mide en HP, así que pueden convivir módulos de distintas marcas.
+\textbf{Fuente abierta:} Que el diseño, el código o la documentación de algo está disponible públicamente para que cualquiera pueda usarlo, estudiarlo, modificarlo y compartirlo. A diferencia de «código abierto», no tiene que ver necesariamente con código.
 
 \textbf{Git:} Sistema de control de versiones que registra los cambios del código en una serie de commits.
 
-\textbf{GitHub:} Plataforma en la nube donde se guardan los repositorios de Git. Permite colaborar en proyectos y publicar el código de forma abierta.
+\textbf{GitHub:} Empresa con una plataforma en la nube donde se guardan repositorios de Git. Permite colaborar en proyectos y publicar el código de forma abierta.
 
-\textbf{KiCad:} Programa de código abierto para diseñar circuitos y placas electrónicas (PCB).
+\textbf{KiCad:} Programa de fuente abierta para diseñar circuitos y placas electrónicas (PCB).
 
 \textbf{Luthería electrónica:} Oficio de diseñar, fabricar y reparar instrumentos musicales electrónicos.
 
 \textbf{Markdown:} Lenguaje simple para dar formato a textos, con el que escribí el registro de cada semana de la práctica.
 
-\textbf{Modelado paramétrico:} Forma de modelar en la que las medidas de una pieza se definen con parámetros. Al cambiar un parámetro, el modelo se actualiza solo.
+\textbf{Modelado paramétrico:} Estrategia de modelado en la que las medidas se definen con parámetros.
 
-\textbf{OpenSCAD:} Programa de código abierto para modelar en 3D escribiendo código, en vez de dibujar.
+\textbf{OpenSCAD:} Programa de fuente abierta para modelar en 3D escribiendo código.
 
 \textbf{OSHWA (Open Source Hardware Association):} Organización que certifica que un proyecto de hardware cumple con la definición de hardware abierto.
+
+\textbf{p5.js:} Biblioteca de fuente abierta de JavaScript para programar gráficas, animaciones e interacciones que se ven en el navegador.
 
 \textbf{PCB (Printed Circuit Board):} Placa de circuito impreso, donde se sueldan y conectan los componentes electrónicos.
 
 \textbf{Permacomputación:} Práctica que busca que la tecnología dure, se pueda reparar y se adapte a pocos recursos, como lo contrario de la obsolescencia programada.
 
-\textbf{Popusintes:} Colección de sintetizadores modulares del proyecto Popusíntesis, en formato Eurorack y en su versión virtual en VCV Rack.
+\textbf{Popusintes:} Línea de productos de piruetas SpA: sintetizadores modulares en formato Eurorack, con su versión virtual en VCV Rack.
 
-\textbf{Repositorio:} Carpeta de un proyecto en Git, con todos sus archivos y el historial de sus cambios.
+\textbf{Popusintesíntesis:} Tesis de doctorado de \href{https://github.com/montoyamoraga}{Aarón Montoya} en Artes y Humanidades en la USACH. Es el concepto detrás de los Popusintes: popularizar la síntesis sonora.
+
+\textbf{Repositorio:} Carpeta en Git, con todos sus archivos y el historial de sus cambios.
 
 \textbf{SemVer (versionado semántico):} Forma de numerar las versiones de un proyecto con tres números (mayor, menor y parche) según el tipo de cambio.
 
 \textbf{Tolerancia:} Espacio que se deja entre dos piezas para que calcen. Depende de la precisión de la impresora y del material.
 
-\textbf{VCV Rack:} Programa de código abierto que simula un sintetizador modular Eurorack en el computador.
+\textbf{VCV Rack:} Programa de fuente abierta que simula un sintetizador modular Eurorack en el computador.
 
-\textbf{XLR:} Conector de audio de tres contactos, que se usa sobre todo para micrófonos y equipos profesionales.
+\textbf{XLR:} Conector de audio balanceado de tres contactos, que se usa sobre todo para micrófonos y equipos profesionales.
 
-\end{multicols}
+\end{multicols}}
 \capitulo{Introducción}{INTRODUCCIÓN}{introducción}
 \begin{multicols}{2}
-Durante el segundo semestre de 2026 realicé mi práctica profesional en Piruetas (Piruetas SpA), un estudio de arte electrónico y computacional, como apoyo en el proyecto de tesis \textbf{Popusíntesis}, que busca popularizar la síntesis sonora a través de hardware y software de fuente abierta, de bajo costo y documentado en español. En total dediqué 320 horas, entre el LID, República 180, mi casa y distintas salidas a terreno.
+Durante el segundo semestre de 2026 realicé mi práctica profesional en \textbf{piruetas SpA}, un estudio de arte electrónico y computacional, como apoyo en \textbf{Popusintes}, su línea de sintetizadores modulares, que nace de la tesis \textbf{Popusintesíntesis} y busca popularizar la síntesis sonora a través de hardware y software de fuente abierta, de bajo costo y documentado en español. En total dediqué 320 horas, entre trabajo remoto asíncrono, tanto en mi casa como en la universidad, en particular en el LID y en República 180, además de reuniones semanales y salidas a terreno.
 
-La oportunidad de realizar esta práctica surgió después de haber desarrollado un proyecto en conjunto y de haber participado en cursos con \href{https://github.com/montoyamoraga}{Aarón}, instancias en las que fui desarrollando un fuerte interés por los sintetizadores y la síntesis sonora. Este interés continuó creciendo de manera personal, a través de la experimentación y el aprendizaje autónomo. A esto se sumaba mi interés por la academia y la investigación, por lo que realizar mi práctica en Piruetas representaba un cruce entre distintos intereses que han ido orientando mi desarrollo y las decisiones que estoy tomando respecto a mi futuro profesional.
+La oportunidad de realizar esta práctica surgió después de haber desarrollado un proyecto en conjunto y de haber participado en cursos con \href{https://github.com/montoyamoraga}{Aarón Montoya}, instancias en las que fui desarrollando un fuerte interés por los sintetizadores y la síntesis sonora. Este interés continuó creciendo de manera personal, a través de la experimentación y el aprendizaje autónomo. A esto se sumaba mi interés por la academia y la investigación, por lo que realizar mi práctica en piruetas SpA representaba un cruce entre distintos intereses que han ido orientando mi desarrollo y las decisiones que estoy tomando respecto a mi futuro profesional.
 
-Mi trabajo principal fue diseñar las carcasas de los Popusintes en formato Eurorack, modeladas de forma paramétrica en OpenSCAD. En paralelo diseñé la caja de Tacto 48, un amplificador para micrófono piezoeléctrico, un tipo de micrófono de contacto que capta las vibraciones de la superficie a la que está adherido y las transforma en señales eléctricas. También trabajé en las correcciones y la fabricación del \textbf{bote}, la caja en formato Eurorack donde van los paneles de los módulos, que presento en el proyecto \#2, y armé mi portafolio web.
+Fui contratada como practicante por mi rendimiento en los talleres y cursos que tomé con el equipo de piruetas SpA. Soy su segunda practicante y la primera de la UDP, y, por el trabajo realizado, quieren seguir recibiendo practicantes.
+
+Mi trabajo principal fue diseñar las carcasas de los Popusintes en formato Eurorack, modeladas de forma paramétrica en OpenSCAD. En paralelo diseñé la caja de tacto48, un amplificador para micrófono piezoeléctrico, un tipo de micrófono de contacto que capta las vibraciones de la superficie a la que está adherido y las transforma en señales eléctricas. También trabajé en las correcciones y la fabricación del \textbf{bote}, una carcasa para sintetizadores en formato Eurorack, que presento en el proyecto \#2, y armé mi portafolio web.
 
 En este informe presento la organización en la que realicé la práctica, su metodología de trabajo y cómo me inserté en ella, el cronograma de los proyectos, el desarrollo de cada uno y mis conclusiones. Entre los principales aprendizajes están el valor del registro y de la iteración como formas de diseñar, la importancia del lenguaje dentro del diseño y el trabajo en comunidad.
 
 \end{multicols}
 \capitulo{Perfil de la organización receptora}{PERFIL DE LA ORGANIZACIÓN RECEPTORA}{perfil de la organización receptora}
 \begin{multicols}{2}
-Piruetas (\textbf{piruetas SpA}) es un estudio chileno de arte electrónico y computacional, fundado por \href{https://github.com/montoyamoraga}{Aarón} Montoya-Moraga. Diseña y fabrica instrumentos, máquinas e interfaces electrónicas, y publica sus esquemáticos, placas, firmware, código y manuales con licencias abiertas, en repositorios de GitHub bajo la organización piruetasxyz. El equipo trabaja principalmente en el \textbf{LID}, el Laboratorio de Interacción Digital de Diseño UDP, que dirige Aarón, y en República 180.
+\textbf{piruetas SpA} es un estudio chileno de arte electrónico y computacional, fundado por \href{https://github.com/montoyamoraga}{Aarón} Montoya-Moraga. Diseña y fabrica instrumentos, máquinas e interfaces electrónicas, y publica sus esquemáticos, placas, firmware, código y manuales con licencias abiertas, en repositorios de GitHub bajo la organización piruetasxyz. Gran parte del trabajo es remoto: este semestre usamos el \textbf{LID}, el Laboratorio de Interacción Digital de Diseño UDP, como cowork en un horario de baja afluencia, los lunes en la mañana.
 
-Su proyecto principal es \textbf{Popusíntesis}, la tesis de doctorado de Aarón en Artes y Humanidades en la USACH, que busca popularizar la síntesis sonora con hardware y software de fuente abierta, de bajo costo y documentado en español. Dentro de este proyecto se desarrollan los \textbf{Popusintes}, una colección de módulos de síntesis en formato Eurorack diseñada en Chile, junto con su versión virtual para VCV Rack. Dos de sus placas, la fuente de poder \textbf{chufe} y el bus \textbf{chufebu}, cuentan con certificación de hardware abierto \textbf{OSHWA} (\href{https://certification.oshwa.org/cl000011.html}{CL000011} y \href{https://certification.oshwa.org/cl000010.html}{CL000010}).
+Su proyecto principal es \textbf{Popusintes}, su línea de productos: módulos de síntesis en formato Eurorack diseñados en Chile, junto con su versión virtual para VCV Rack. Nace de \textbf{Popusintesíntesis}, la tesis de doctorado de \href{https://github.com/montoyamoraga}{Aarón Montoya} en Artes y Humanidades en la USACH, que es el concepto detrás de los productos: popularizar la síntesis sonora con hardware y software de fuente abierta, de bajo costo y documentado en español. Dos de sus placas, la fuente de poder \textbf{chufe} y el bus \textbf{chufebu}, cuentan con certificación de hardware abierto \textbf{OSHWA} (\href{https://certification.oshwa.org/cl000011.html}{CL000011} y \href{https://certification.oshwa.org/cl000010.html}{CL000010}).
 
-Entre sus otros proyectos están \textbf{\href{https://piruetas.xyz/clientes/sokio/}{Sokio}}, una máquina de percusión robótica con solenoides controlados por MIDI para la ópera \textit{Splitting/Absence}, presentada en el Teatro Latea de Nueva York (2025) y en el Centro Cultural Gabriela Mistral (2026), en la que participé junto a \href{https://github.com/misaaaaaa}{Mati}; y los talleres de diseño de máquinas electrónicas y computacionales de Diseño UDP, que imparten Aarón y Matías Serrano.
+Entre sus clientes está \textbf{\href{https://piruetas.xyz/clientes/sokio/}{Sokio}}, para quien desarrolló una máquina de percusión robótica con solenoides controlados por MIDI para la ópera \textit{Splitting/Absence}, presentada en el Teatro Latea de Nueva York (2025) y en el Centro Cultural Gabriela Mistral (2026). En ese trabajo participé junto a \href{https://github.com/misaaaaaa}{Mati}. Además, \href{https://github.com/montoyamoraga}{Aarón Montoya} y Matías Serrano imparten los talleres de diseño de máquinas electrónicas y computacionales de Diseño UDP.
 
-Como referente tomamos a Oskitone, una empresa que tiene como quehacer la educación. Me parece muy admirable y siento que es un movilizante importante para Piruetas: expandir esta pasión por el arte sonoro, hacerlo más cercano y costeable, más entendible y ameno para su comprensión.
+Como referente tomamos a Oskitone, una empresa que tiene como quehacer la educación. Me parece muy admirable y siento que es un movilizante importante para piruetas SpA: expandir esta pasión por el arte sonoro, hacerlo más cercano y costeable, más entendible y ameno para su comprensión.
 
 \seccion{Principios y objetivos}
-Piruetas entiende la \textbf{luthería electrónica} como una práctica artística: diseñar, fabricar, reparar y documentar instrumentos bajo principios de código abierto, bajo costo y reparabilidad. Construir instrumentos reparables es también una postura frente a la obsolescencia programada y la basura electrónica.
+piruetas SpA entiende la \textbf{luthería electrónica} como una práctica artística: diseñar, fabricar, reparar y documentar instrumentos bajo principios de fuente abierta, bajo costo y reparabilidad. Construir instrumentos reparables es también una postura frente a la obsolescencia programada y la basura electrónica.
 
 \begin{itemize}
 \item \textbf{Investigación artística:} Desarrollar la construcción de sintetizadores como un proceso de investigación colectiva, abierta y situada en Chile.
@@ -76,35 +83,52 @@ Piruetas entiende la \textbf{luthería electrónica} como una práctica artísti
 \item \textbf{Reproducibilidad:} Que personas sin formación en electrónica puedan armar los diseños con componentes disponibles en Chile.
 \item \textbf{Apertura:} Abrir el proceso al público con talleres, sesiones de escucha e improvisación y material educativo.
 \end{itemize}
-\pendiente{misión y visión oficiales, si Piruetas las tiene}
+\pendiente{misión y visión oficiales, si piruetas SpA las tiene}
 
 \seccion{Recursos humanos y materiales}
-El equipo son cinco personas de diseño y artes sonoras y mediales. Cuenta con impresoras 3D Bambu Lab, cautines, extractores de humo, amplificadores, osciloscopios, sintetizadores de referencia (KORG ARP 2600 M y MS-20 mini) e instrumentos Eurorack propios.
+piruetas SpA tiene dos personas estables: \href{https://github.com/montoyamoraga}{Aarón Montoya}, su fundador, y \href{https://github.com/janisepulveda}{Janis Sepúlveda}, trabajadora contratada. Además trabaja con dos freelancers para proyectos, \href{https://github.com/misaaaaaa}{Matías Serrano} y \href{https://github.com/matbutom}{Mateo Arce}. Como infraestructura cuenta con una impresora 3D Bambu Lab, cautines, extractor de humo, computadores y sintetizadores.
 
 \end{multicols}
 \capitulo{Organigrama}{ORGANIGRAMA}{organigrama}
 \begin{multicols}{2}
-\href{https://github.com/montoyamoraga}{Aarón} Montoya-Moraga dirige Piruetas y el proyecto Popusíntesis. En la postulación a la residencia 2027 del Centro Cultural de España en Santiago, el equipo se organiza en tres áreas, que trabajan junto a él:
+\href{https://github.com/montoyamoraga}{Aarón} Montoya-Moraga dirige \textbf{piruetas SpA} y el proyecto Popusintes. En la postulación a la residencia 2027 del Centro Cultural de España en Santiago, el equipo se organiza en tres áreas:
 
 \begin{itemize}
-\item \textbf{Diseño electrónico:} Matías Serrano.
+\item \textbf{Diseño electrónico:} Matías Serrano y Camila Ramírez.
 \item \textbf{Prototipado, pruebas y adquisición de materiales:} Mateo Arce y Janis Sepúlveda.
-\item \textbf{Documentación, fotografía y tutoriales:} Bernardita Jesús.
+\item \textbf{Documentación, fotografía y tutoriales:} Bernardita Jesús y Emilia Guerra.
 \end{itemize}
+
+Durante mi práctica, el equipo se ordenó así: primero \href{https://github.com/montoyamoraga}{Aarón Montoya}, que dirige esta microempresa; después \href{https://github.com/janisepulveda}{Janis Sepúlveda}, project manager y única empleada en 2026; luego yo, como practicante del segundo semestre de 2026; y después \href{https://github.com/misaaaaaa}{Matías Serrano} y \href{https://github.com/matbutom}{Mateo Arce}, freelancers para distintos proyectos.
 \end{multicols}
 \par\medskip{\small\renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\linewidth}{@{}l@{\hspace{0.9cm}}X@{}}
 \toprule
 \textbf{Persona} & \textbf{Rol y tareas} \\
 \midrule
-\href{https://github.com/montoyamoraga}{Aarón Montoya-Moraga} & Fundador y director de piruetas SpA y del proyecto Popusíntesis. Director del LID de Diseño UDP y supervisor de mi práctica. \\
-\href{https://github.com/misaaaaaa}{Matías Serrano} & Académico y artista sonoro y medial. Diseño electrónico de las placas, como la de Tacto 48. \\
-\href{https://github.com/janisepulveda}{Janis Sepúlveda} & Project manager en piruetas SpA. Prototipado, pruebas y adquisición de materiales. \\
-\href{https://github.com/matbutom}{Mateo Arce} & Prototipado, pruebas y adquisición de materiales. \\
-Bernardita Jesús Lobo Baeza & Practicante en piruetas SpA. Diseño paramétrico de carcasas, fabricación digital, documentación y fotografía. \\
+\href{https://github.com/montoyamoraga}{Aarón Montoya-Moraga} & Fundador y director de piruetas SpA y del proyecto Popusintes, y supervisor de mi práctica. \\
+\href{https://github.com/janisepulveda}{Janis Sepúlveda} & Project manager y única empleada de piruetas SpA en 2026. Prototipado, pruebas y adquisición de materiales. \\
+Bernardita Jesús Lobo Baeza & Practicante de piruetas SpA en el segundo semestre de 2026. Diseño paramétrico de carcasas, fabricación digital, documentación y fotografía. \\
+\href{https://github.com/misaaaaaa}{Matías Serrano} & Freelancer para distintos proyectos. Académico y artista sonoro y medial. Diseño electrónico de las placas, como la de tacto48. \\
+\href{https://github.com/matbutom}{Mateo Arce} & Freelancer para distintos proyectos. Prototipado, pruebas y adquisición de materiales. \\
 \bottomrule
 \end{tabularx}}\par\medskip
+% organigramas durante la práctica y en 2027
+\par\medskip\noindent
+\organigrama{Durante mi práctica (2026)}{%
+  {\nivelorg{Aarón Montoya-Moraga}{Fundador y director}},
+  {\nivelorg{Janis Sepúlveda}{Project manager, única empleada}},
+  {\nivelorg{Bernardita Jesús}{Practicante, segundo semestre}},
+  {\nivelorg{Matías Serrano y Mateo Arce}{Freelancers para distintos proyectos}}}%
+\hfill
+\organigrama{2027}{%
+  {\nivelorg{Aarón Montoya-Moraga}{Fundador y director}},
+  {\nivelorg{Janis Sepúlveda}{Project manager}},
+  {\nivelorg{Camila Ramírez}{Practicante}},
+  {{\bfseries Matías Serrano, Mateo Arce,}\\{\bfseries Emilia Guerra y Bernardita Jesús}\\{\color{gris}Freelancers para distintos proyectos}}}\par\medskip
 \begin{multicols}{2}
+Para 2027 se proyecta continuar con el mismo equipo, y se pronostica que ingresen Camila Ramírez como practicante y Emilia Guerra como freelancer, y que yo continúe como freelancer.
+
 \pendiente{cómo visualizo mi rol en cuanto a responsabilidad y jerarquía dentro del equipo}
 
 \end{multicols}
@@ -112,9 +136,10 @@ Bernardita Jesús Lobo Baeza & Practicante en piruetas SpA. Diseño paramétrico
 \begin{multicols}{2}
 \pendiente{infografía o esquema de la metodología}
 
-La metodología de trabajo de Piruetas se basa en la \textbf{iteración} y el \textbf{registro}. Cada pieza se modela con código, se fabrica, se prueba físicamente y se vuelve a ajustar, y cada versión queda registrada.
+La metodología de trabajo de piruetas SpA se basa en la \textbf{investigación de referentes}, la \textbf{iteración} y el \textbf{registro}. Cada pieza parte de la revisión de referentes, se modela con código, se fabrica, se prueba físicamente y se vuelve a ajustar, y cada versión queda registrada.
 
 \begin{enumerate}
+\item \textbf{Investigación de referentes:} Se investigan constantemente referentes: otros productos, otros artistas, libros y otras fuentes, que orientan las decisiones de diseño.
 \item \textbf{Modelado paramétrico:} Las piezas se modelan con código en OpenSCAD, con constantes y módulos comunes, para que un cambio en una medida se aplique a todas las piezas.
 \item \textbf{Fabricación digital:} Las piezas se imprimen en 3D para probarlas.
 \item \textbf{Prueba física:} Se comprueba que los componentes calcen, se miden las tolerancias y se detectan los problemas.
@@ -122,14 +147,14 @@ La metodología de trabajo de Piruetas se basa en la \textbf{iteración} y el \t
 \item \textbf{Control de versiones:} Cada versión se graba en la pieza impresa y se registra en Git y GitHub.
 \item \textbf{Documentación:} El proceso se documenta en Markdown, en español, en repositorios abiertos.
 \end{enumerate}
-Me inserté en este proceso como responsable del diseño de las carcasas: programaba los modelos, los imprimía, los probaba y registraba cada cambio, en diálogo constante con Aarón, que revisaba los avances y los integraba a los repositorios del proyecto.
+Me inserté en este proceso como responsable del diseño de las carcasas: programaba los modelos, los imprimía, los probaba y registraba cada cambio, en diálogo constante con \href{https://github.com/montoyamoraga}{Aarón Montoya}, que revisaba los avances y los integraba a los repositorios del proyecto.
 
 Cuando haces una práctica iterativa, debes estar dispuesto a aprender de ese ejercicio en la repetición. No esperas un resultado; la iteración le da el valor, la iteración es la materialización. Por eso, cada vez que nos encontrábamos con un conflicto, me enfocaba en probar los elementos para buscar soluciones desde lo concreto. A la vez, fui organizando mis métodos de registro, volviendo a darle valor como un medio para captar y compartir mis aprendizajes.
 
 \end{multicols}
 \capitulo{Carta Gantt}{CARTA GANTT}{carta gantt}
 \begin{multicols}{2}
-La siguiente carta Gantt muestra los proyectos y tareas de la práctica por semana. Varias etapas se desarrollaron en paralelo, como el diseño de los paneles y la lectura de la tesis, o la caja de Tacto 48 y la fuente de poder. Entre la semana 08 y la 09 hubo una semana de receso.
+La siguiente carta Gantt muestra los proyectos y tareas de la práctica por semana. Varias etapas se desarrollaron en paralelo, como el diseño de los paneles y la lectura de la tesis, o la caja de tacto48 y la fuente de poder. Entre la semana 08 y la 09 hubo una semana de receso.
 
 \end{multicols}
 \par\medskip\noindent\resizebox{\linewidth}{!}{%
@@ -141,14 +166,15 @@ La siguiente carta Gantt muestra los proyectos y tareas de la práctica por sema
 \gantttitle{semanas de práctica}{19} \\
 \gantttitlelist{1,...,19}{1} \\
 \ganttbar{Inicio y planificación}{1}{2} \\
-\ganttbar{Popusíntesis y entorno de desarrollo}{3}{4} \\
+\ganttbar{Popusintesíntesis y entorno de desarrollo}{3}{4} \\
 \ganttbar{Paneles y cajas Eurorack}{3}{8} \ganttbar{}{14}{14} \ganttbar{}{18}{18} \\
 \ganttbar{Portafolio web}{8}{8} \\
 \ganttbar{Proyectos de apoyo}{9}{9} \\
-\ganttbar{Caja de Tacto 48}{10}{13} \\
+\ganttbar{Carcasa tacto48}{10}{13} \\
 \ganttbar{Fuente de poder Eurorack}{12}{12} \ganttbar{}{18}{18} \\
 \ganttbar{Salidas y comunidad}{5}{9} \ganttbar{}{14}{14} \\
-\ganttbar{Bote v0.1 rev-e y fabricación}{17}{18} \\
+\ganttbar{Banda de Martín Gubbins}{13}{14} \\
+\ganttbar{bote v0.1 y fabricación}{17}{18} \\
 \ganttbar{Cierre e informe de práctica}{15}{19}
 \end{ganttchart}}\par\medskip
 \begin{multicols}{2}
@@ -159,21 +185,21 @@ Las horas por semana están en la tabla "Distribución de trabajo" del \href{htt
 En esta sección presento los proyectos en los que participé durante la práctica. Para cada uno describo el encargo, cómo lo desarrollé, los fundamentos de las decisiones de diseño, los resultados y su ficha.
 
 \begin{itemize}
-\item \textbf{Proyecto \#1:} Cajas y paneles de los Popusintes.
-\item \textbf{Proyecto \#2:} Bote v0.1 rev-e.
-\item \textbf{Proyecto \#3:} Caja de Tacto 48.
+\item \textbf{Proyecto \#1:} Cajas y paneles Popusintes.
+\item \textbf{Proyecto \#2:} bote v0.1.
+\item \textbf{Proyecto \#3:} Carcasa tacto48.
 \end{itemize}
 
 Además, en el capítulo «Encargo» presento el desarrollo de mi portafolio web.
 
-\proyecto{1}{Cajas y paneles de los Popusintes}
+\proyecto{1}{Cajas y paneles Popusintes}
 \begin{multicols}{2}
-\subseccion{1. Visión general del proyecto}
+\subseccion{1. Visión general}
 Este fue el proyecto principal de mi práctica y también el más desafiante, porque implicó aprender una nueva forma de modelar y diseñar. Tuve que aprender a trabajar con código en \textbf{OpenSCAD}, utilizando parámetros, constantes y variables para construir modelos que pudieran modificarse y actualizarse desde un mismo código. Esto significó enfrentarme no solo a una nueva herramienta, sino también a una manera distinta de abordar el diseño.
 
 A partir de este proyecto fui desarrollando una metodología de trabajo basada en la investigación, el aprendizaje de herramientas, la experimentación y la iteración. El registro de cada prueba, ajuste y versión fue fundamental para comprender los resultados y tomar decisiones de diseño. Esta forma de trabajo se convirtió en una base para el desarrollo del resto de los proyectos durante mi práctica.
 
-El encargo vino de \href{https://github.com/montoyamoraga}{Aarón}, como parte de su tesis Popusíntesis. Consistía en diseñar las carcasas de los \textbf{Popusintes}, una colección de sintetizadores modulares en formato \textbf{Eurorack}, para normar las dimensiones, las formas y el lenguaje de los sintetizadores que se producen en Piruetas. Las carcasas debían modelarse con código para que fueran replicables, modificables y documentadas en español.
+El encargo vino de \href{https://github.com/montoyamoraga}{Aarón Montoya}, a partir de su tesis Popusintesíntesis. Consistía en diseñar las carcasas de los \textbf{Popusintes}, la línea de sintetizadores modulares en formato \textbf{Eurorack} de piruetas SpA, para normar las dimensiones, las formas y el lenguaje de los sintetizadores que se producen ahí. Las carcasas debían modelarse con código para que fueran replicables, modificables y documentadas en español. Así, el proyecto abarcó código paramétrico, documentación textual y documentación gráfica.
 
 Me hizo mucho sentido con la tesis el valor que le estamos dando al modelado 3D con código, no solo para poder hacerlo escalable, sino también para tomar la responsabilidad de hacer proyectos replicables, que se puedan modificar y potenciar. La \textbf{permacomputación} como lo contrario de la obsolescencia programada, pura resistencia. También me hizo sentido usar los sintetizadores como un \textbf{instrumento pedagógico} y facilitar el acceso a hacer ruido y aprender de síntesis, ya que, a veces, solo conocer las posibilidades de aprendizaje puede llegar a ser un privilegio.
 
@@ -256,9 +282,9 @@ En las pruebas físicas comprobé que, en los módulos de 4 HP, dos jacks no cab
 \subseccion{4. Resultados}
 Llegué a la versión \textbf{0.0.9} de las cajas y paneles, con todos los módulos en 5 y 10 HP. Los cambios quedaron en el código común, así que se aplican a todos los paneles a la vez. Todos los módulos necesarios quedaron modelados e impresos.
 
-Luego de que \href{https://github.com/montoyamoraga}{Aarón} encargara una serie de PCB, tenemos dos módulos completamente listos y funcionales, \textbf{atenu} y \textbf{suma}, que se mostrarán en la tesis doctoral para que puedan utilizarse en las pruebas.
+Luego de que \href{https://github.com/montoyamoraga}{Aarón Montoya} encargara una serie de PCB, tenemos dos módulos completamente listos y funcionales, \textbf{atenu} y \textbf{suma}, que se mostrarán este diciembre de 2026 en la candidatura de su tesis doctoral, para que puedan utilizarse en las pruebas. Además, ya están a la venta en tirajes limitados, y en noviembre de 2026 tuvimos las primeras ventas.
 
-\href{https://github.com/montoyamoraga}{Aarón} quedó completamente conforme con el resultado, al que él llama estar cumpliendo un sueño: fabricar desde Chile sintetizadores modulares propios, con hardware y software de fuente abierta, de bajo costo y documentados en español, para que cualquier persona pueda construirlos, repararlos y aprender síntesis con ellos.
+\href{https://github.com/montoyamoraga}{Aarón Montoya} quedó completamente conforme con el resultado, al que llama estar cumpliendo un sueño: fabricar desde Chile sintetizadores modulares propios, con hardware y software de fuente abierta, de bajo costo y documentados en español, para que cualquier persona pueda construirlos, repararlos y aprender síntesis con ellos.
 
 \end{multicols}
 % Fila de cuatro fotos del mismo alto: atenu (amarillo) y suma (naranjo), en perspectiva y de frente,
@@ -269,28 +295,29 @@ Luego de que \href{https://github.com/montoyamoraga}{Aarón} encargara una serie
 \fotozoom{0.27\textwidth}{0.8002}{1.4}{0.5}{0.53}{semana-19/imagenes/foto-40.jpg}\hfill
 \fotozoom{0.27\textwidth}{0.75}{1.5}{0.497}{0.4875}{semana-19/imagenes/foto-41.jpg}\par
 \vspace{0.35em}
-{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Módulos atenu, en amarillo, y suma, en naranjo, armados con sus paneles impresos en PLA y las perillas unificadas.\par}
+{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Módulos atenu, en amarillo, y suma, en naranjo, armados con sus paneles impresos en PLA y las perillas unificadas, en noviembre de 2026.\par}
 \smallskip
-\codigoyficha{Código de las cajas y paneles}
+\codigoyficha{Código cajas y paneles}
 {Todo el código OpenSCAD de las cajas y paneles de los Popusintes: 46 archivos y 1278 líneas, desde las constantes y piezas comunes hasta el panel de cada módulo.}
 {codigo/codigo-paneles}{
-Nombre & Cajas y paneles de los Popusintes \\
-Cliente & Piruetas, proyecto Popusíntesis \\
+Nombre & Cajas y paneles Popusintes \\
+Proyecto & Popusintes, de piruetas SpA \\
+Rol & Diseñadora industrial y programadora \\
 Fechas & Julio a noviembre de 2026 \\
 Autores & Bernardita Jesús Lobo Baeza, Aarón Montoya-Moraga \\
 Realización técnica & OpenSCAD, impresión 3D en PLA (Bambu Lab), Git y GitHub \\
 }
-\proyecto{2}{Bote v0.1 rev-e}
+\proyecto{2}{bote v0.1}
 \begin{multicols}{2}
-\subseccion{1. Visión general del proyecto}
-El \textbf{bote} es una caja Eurorack imprimible en 3D, modelada en OpenSCAD a partir de las constantes y los módulos compartidos que desarrollé para las cajas y paneles de Popusíntesis. Su función es reunir varios módulos Eurorack. Los paneles se atornillan con tornillos M3 a los rieles superior e inferior, mientras que las paredes laterales tienen perforaciones para permitir el paso del bus de poder.
+\subseccion{1. Visión general}
+El \textbf{bote} es una caja Eurorack imprimible en 3D, modelada en OpenSCAD a partir de las constantes y los módulos compartidos que desarrollé para las cajas y paneles de los Popusintes. Su función es reunir varios módulos Eurorack. Los paneles se atornillan con tornillos M3 a los rieles superior e inferior, mientras que las paredes laterales tienen perforaciones para permitir el paso del bus de poder.
 
-El encargo fue corregir sus dimensiones, su altura y sus perforaciones, e incorporar la fuente de poder \textbf{chufe} y el bus \textbf{chufebu}, diseñados por \href{https://github.com/montoyamoraga}{Aarón} junto a \href{https://github.com/misaaaaaa}{Mati}, para fabricar los botes que se utilizarían en la tesis.
+El encargo fue corregir sus dimensiones, su altura y sus perforaciones, e incorporar la fuente de poder \textbf{chufe} y el bus \textbf{chufebu}, diseñados por \href{https://github.com/montoyamoraga}{Aarón Montoya} junto a \href{https://github.com/misaaaaaa}{Mati}, para fabricar los botes que se utilizarían en la tesis.
 
 \subseccion{2. Desarrollo}
-El trabajo consistió en ajustar el diseño del bote mediante distintas revisiones, probando sus dimensiones y la disposición de los componentes. La primera versión, rev-a, tenía un ancho de 48 HP y una profundidad útil de 90 mm. En las siguientes revisiones fui modificando estas medidas hasta llegar a un ancho de 40 HP y una profundidad útil de 60 mm.
+El trabajo consistió en ajustar el diseño del bote mediante distintas revisiones, probando sus dimensiones y la disposición de los componentes. La primera iteración, rev-a, tenía un ancho de 48 HP y una profundidad útil de 90 mm. En las siguientes revisiones fui modificando estas medidas hasta llegar a un ancho de 40 HP y una profundidad útil de 60 mm.
 
-Junto a \href{https://github.com/montoyamoraga}{Aarón} redujimos la profundidad útil e incorporamos postes en el piso para atornillar la fuente de poder y el bus. También ajustamos los agujeros piloto de los rieles para los tornillos M3: después de imprimir una prueba de agujeros, aumentamos su diámetro a 2,9 mm.
+Junto a \href{https://github.com/montoyamoraga}{Aarón Montoya} redujimos la profundidad útil e incorporamos postes en el piso para atornillar la fuente de poder y el bus. También ajustamos los agujeros piloto de los rieles para los tornillos M3: después de imprimir una prueba de agujeros, aumentamos su diámetro a 2,9 mm.
 
 Por mi parte, rediseñé las perforaciones de las paredes laterales para permitir el paso del bus de poder. Este elemento también fue cambiando durante las revisiones, tanto en sus dimensiones como en su geometría.
 
@@ -338,15 +365,15 @@ Antes de imprimir la caja completa, probé esta geometría en un tramo de pared 
 \subseccion{4. Resultados}
 Después de las distintas revisiones, llegamos a la versión \textbf{rev-e} del bote. Para su fabricación compramos filamentos de PLA amarillo, naranja y verde y comenzamos a imprimir las unidades destinadas a las distintas comisiones de la tesis.
 
-En los botes finales montamos la fuente de poder chufe, el bus chufebu y los módulos Eurorack. También realizamos pruebas de conexión y funcionamiento, utilizando el módulo suma y un osciloscopio para observar la señal.
+En los botes finales montamos la fuente de poder chufe, el bus chufebu y los módulos Eurorack. También realizamos pruebas de conexión y funcionamiento, utilizando el módulo suma v0.1 rev-b y un osciloscopio para observar la señal. Además, \href{https://github.com/montoyamoraga}{Aarón Montoya} ya publicó la versión v1.0 rev-a del bote.
 
 \end{multicols}
 \setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
 % Dos fotos del bote final armado (recortadas a la misma proporción que las del osciloscopio).
 \par\smallskip\noindent
-\fotorecorte{\anchocol}{0.36\textwidth}{0.8507}{0.5}{0.5}{semana-19/imagenes/foto-49.jpg}%
+\fotorecorte{\anchocol}{0.32\textwidth}{0.8507}{0.5}{0.5}{semana-19/imagenes/foto-49.jpg}%
 \hspace{\columnsep}%
-\fotorecorte{\anchocol}{0.36\textwidth}{0.846}{0.5}{0.5}{semana-19/imagenes/foto-50.jpg}\par
+\fotorecorte{\anchocol}{0.32\textwidth}{0.846}{0.5}{0.5}{semana-19/imagenes/foto-50.jpg}\par
 \vspace{0.35em}
 {\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote final impreso en PLA amarillo, con un módulo VCF de Clacktronics, la fuente chufe y el bus chufebu montados.\par}
 \smallskip
@@ -356,21 +383,22 @@ En los botes finales montamos la fuente de poder chufe, el bus chufebu y los mó
 \hspace{\columnsep}%
 \makebox[\anchocol][c]{\includegraphics[angle=90,width=\anchocol]{semana-19/imagenes/foto-43.jpg}}\par
 \vspace{0.35em}
-{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote impreso en PLA amarillo, con el módulo suma, la fuente chufe y el bus chufebu conectados, probando la señal en un osciloscopio.\par}
+{\centering\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Bote impreso en PLA amarillo, con el módulo suma v0.1 rev-b, la fuente chufe y el bus chufebu conectados, probando la señal en un osciloscopio.\par}
 \smallskip
-\codigoyficha{Código del bote}
+\codigoyficha{Código bote}
 {Todo el código OpenSCAD del bote: 17 archivos y 1199 líneas, con las cinco revisiones de la caja, de rev-a a rev-e, y las pruebas de agujeros y de pared.}
 {codigo/codigo-bote}{
-Nombre & Bote v0.1 rev-e \\
-Cliente & Piruetas, proyecto Popusíntesis \\
+Nombre & bote v0.1 \\
+Proyecto & Popusintes, de piruetas SpA \\
+Rol & Diseñadora industrial y programadora \\
 Fechas & Noviembre de 2026 \\
 Autores & Aarón Montoya-Moraga, Bernardita Jesús Lobo Baeza \\
 Realización técnica & OpenSCAD, impresión 3D en PLA, PCB chufe y chufebu \\
 }
-\proyecto{3}{Caja de Tacto 48}
+\proyecto{3}{Carcasa tacto48}
 \begin{multicols}{2}
-\subseccion{1. Visión general del proyecto}
-\textbf{Tacto 48} es un amplificador para micrófono piezoeléctrico. El encargo consistía en diseñar su caja, con un conector XLR y un \textbf{jack TS} (Tip-Sleeve), un conector de audio de 3,5 mm con dos contactos, la punta y la manga, en un formato tipo pedal, utilizando una caja de aluminio Hammond 1590A.
+\subseccion{1. Visión general}
+\textbf{tacto48} es un amplificador para micrófono piezoeléctrico. El encargo consistía en diseñar su caja, con un conector XLR y un \textbf{jack TS} (Tip-Sleeve) de 1/8", un conector de audio con dos contactos, la punta y la manga, en un formato tipo pedal, utilizando una caja de aluminio Hammond 1590A.
 
 \subseccion{2. Desarrollo}
 Primero diseñé una caja impresa en 3D, la versión \textbf{v0.0.1}, para probar que los conectores calzaran. Después pasé a la caja de aluminio 1590A. Antes de definir dónde debía ir cada elemento, desarmé un pedal para observar otras soluciones de diseño utilizadas por distintas marcas al trabajar con cajas Hammond.
@@ -378,7 +406,7 @@ Primero diseñé una caja impresa en 3D, la versión \textbf{v0.0.1}, para proba
 Como la caja viene armada, diseñé \textbf{guías impresas en 3D} para marcar y perforar sus extremos. Fui corrigiéndolas a partir de las pruebas hasta llegar a la versión \textbf{v0.0.4}.
 
 \end{multicols}
-\figura[\textwidth]{foto-34-fondo-negro.jpg}{Tapas impresas de Tacto 48, versión v0.0.1, con el conector XLR y el jack.}
+\figura[\textwidth]{foto-34-fondo-negro.jpg}{Tapas impresas de tacto48, versión v0.0.1, con los conectores XLR y TS de 1/8".}
 % Fila de dos fotos de las guías, del mismo tamaño.
 \setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
 \par\smallskip\noindent
@@ -402,21 +430,22 @@ Separé las guías en una pieza para marcar y otra para perforar. También agreg
 Con las guías v0.0.4 perforé la caja e instalé el XLR y el jack. Durante el proceso de fabricación comprobé que la broca que escogí no era la más adecuada. Aprendí que la perforación grande del XLR debería hacerse con una \textbf{broca corona} y que conviene contar con un Dremel para desbastar la tapa.
 
 \end{multicols}
-\figura[\textwidth]{semana-13/imagenes/foto-37.jpg}{Caja de aluminio terminada, con el XLR y el jack instalados.}
-\codigoyficha[1.85]{Código de la caja de Tacto 48}
-{Todo el código OpenSCAD de la caja de Tacto 48: 5 archivos y 462 líneas, con las constantes y formas comunes, la caja de aluminio 1590A y las plantillas para marcar y perforar.}
+\figura[\textwidth]{semana-13/imagenes/foto-37.jpg}{Caja de aluminio terminada, con terminales XLR y TS de 1/8" instalados.}
+\codigoyficha[1.85]{Código carcasa tacto48}
+{Todo el código OpenSCAD de la carcasa de tacto48: 5 archivos y 462 líneas, con las constantes y formas comunes, la caja de aluminio 1590A y las plantillas para marcar y perforar.}
 {codigo/codigo-tacto48}{
-Nombre & Caja de Tacto 48 \\
-Cliente & Piruetas \\
+Nombre & Carcasa tacto48 \\
+Proyecto & tacto48, producto propio de piruetas SpA \\
+Rol & Diseñadora industrial y programadora \\
 Fechas & Septiembre y octubre de 2026 \\
 Autores & Bernardita Jesús Lobo Baeza; diseño de la placa: Matías Serrano y Aarón Montoya-Moraga \\
 Realización técnica & OpenSCAD, impresión 3D en PLA, caja de aluminio Hammond 1590A, taladro y brocas \\
 }
 \clearpage\addcontentsline{toc}{chapter}{ENCARGOS}
-\capitulodoble[section]{Encargo}{Desarrollo de portafolio web}{Desarrollo de portafolio web}{encargo · desarrollo de portafolio web}
+\capitulodoble[section]{Encargo}{Portafolio web}{Portafolio web}{encargo · portafolio web}
 \begin{multicols}{2}
-\subseccion{1. Visión general del encargo}
-\href{https://github.com/montoyamoraga}{Aarón} me encargó desarrollar mi \textbf{portafolio web}, ya que es una herramienta importante para postular a trabajos y ayudantías, además de permitir mostrar y compartir mis proyectos. Partí desde cero, sin experiencia previa en el desarrollo de páginas web, por lo que este encargo también significó una instancia de aprendizaje.
+\subseccion{1. Visión general}
+\href{https://github.com/montoyamoraga}{Aarón Montoya} me encargó desarrollar mi \textbf{portafolio web}, ya que es una herramienta importante para postular a trabajos y ayudantías, además de permitir mostrar y compartir mis proyectos. Partí desde cero, sin experiencia previa en el desarrollo de páginas web, por lo que este encargo también significó una instancia de aprendizaje.
 
 \subseccion{2. Desarrollo}
 Primero hice una selección de proyectos que contaran con buenos registros visuales. Para orientar el diseño, tomé como referente la página web de lav.io, especialmente por sus previsualizaciones de los proyectos, su simpleza y la forma en que utiliza vínculos y descripciones breves.
@@ -433,12 +462,12 @@ El portafolio se convirtió así en algo más que una plataforma para reunir mis
 El portafolio está publicado en \url{https://bernardita-jesus.github.io/portafolio/}.
 
 \end{multicols}
-% Capturas del portafolio: el inicio y, debajo, dos proyectos del mismo alto (Tacto 48 con el visor 3D en su vista explosionada y Grabaciones de sonido).
+% Capturas del portafolio: el inicio y, debajo, dos proyectos del mismo alto (tacto48 con el visor 3D en su vista explosionada y Grabaciones de sonido).
 \par\smallskip\noindent
 \begin{minipage}{\textwidth}
   \centering\marco{\includegraphics[width=0.86\textwidth]{portafolio-inicio.jpg}}\par
   \vspace{0.35em}
-  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Inicio del portafolio, con la grilla de proyectos.\par}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Inicio del portafolio, con la grilla de proyectos, en diciembre de 2026.\par}
 \end{minipage}\par\smallskip
 \setlength{\anchocol}{\dimexpr(\textwidth-\columnsep)/2\relax}
 \par\smallskip\noindent
@@ -453,25 +482,27 @@ El portafolio está publicado en \url{https://bernardita-jesus.github.io/portafo
   \vspace{0.35em}
   {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Página de Grabaciones de sonido, con las composiciones y grabaciones de campo junto a los instrumentos en 3D.\par}
 \end{minipage}\par\smallskip
-\begin{multicols}{2}
-\subseccion{4. Ficha del encargo}
-\end{multicols}
+% línea y ficha en un mismo bloque, como en las fichas de los proyectos
+\par\noindent\begin{minipage}{\textwidth}
+\lineaficha\vspace{-9.7pt}% misma distancia entre la línea y el título que en las fichas de los proyectos
+\subseccion{4. Ficha encargo}
 \begin{ficha}
 Nombre & Portafolio web \\
-Cliente & Proyecto personal, por encargo de Aarón Montoya-Moraga \\
+Cliente & Aarón Montoya \\
 Fechas & Noviembre de 2026 \\
 Autora & Bernardita Jesús Lobo Baeza \\
 Realización técnica & HTML, CSS y GitHub \\
 \end{ficha}
-\capitulodoble[section]{Otras actividades}{Salidas, encuentros y participación artística}{Otras actividades: salidas, encuentros y participación artística}{otras actividades · salidas, encuentros y participación artística}
+\end{minipage}\par
+\capitulodoble[section]{Otras actividades}{Ensayos, conciertos y clases}{Otras actividades: ensayos, conciertos y clases}{otras actividades · ensayos, conciertos y clases}
 \begin{multicols}{2}
 \subseccion{1. Visión general}
-Durante mi práctica también participé en distintas actividades fuera del desarrollo de los proyectos principales. Acompañé a \href{https://github.com/montoyamoraga}{Aarón} en ensayos, tocatas y presentaciones, además de asistir a clases, simposios, congresos y lanzamientos. También tuve la oportunidad de participar en algunas clases impartidas por profesores vinculados a programas de doctorado, lo que me permitió acercarme a otras líneas de investigación y expandir mis lecturas. Estas instancias fueron importantes para conocer otras formas de creación, investigación y pensamiento, y para entender el valor de los espacios donde se comparten y discuten propuestas artísticas.
+Durante mi práctica también participé en distintas actividades que complementaron el trabajo desarrollado en los proyectos principales. Estas experiencias me permitieron acercarme a otros espacios de creación, investigación y encuentro, tanto desde la práctica artística como desde la formación académica. En particular, me interesó la posibilidad de conocer otras perspectivas, asistir a clases de profesores vinculados a programas de doctorado y expandir mis lecturas.
 
 \subseccion{2. Participación en actividades}
-Entre las actividades en las que participé, una de las más significativas fue el lanzamiento del disco \textit{Subrealistas}, de Hueso Records, en el Centro Cultural GAM. En esa ocasión tuve la oportunidad de tocar junto a Martín Gubbins y \href{https://github.com/montoyamoraga}{Aarón}, participando desde la práctica musical y sonora en un espacio compartido con otros artistas.
+Una de las experiencias más significativas fue el lanzamiento del disco \textit{Subrealistas}, de Hueso Records, en el Centro Cultural GAM. En esa ocasión tuve la oportunidad de tocar junto a Martín Gubbins y \href{https://github.com/montoyamoraga}{Aarón Montoya}. Fue mi primer concierto, y en él toqué sintetizadores.
 
-También acompañé a \href{https://github.com/montoyamoraga}{Aarón} en distintos ensayos y presentaciones, y asistí a actividades académicas y culturales, como clases, simposios, congresos y lanzamientos. Estas experiencias me permitieron acercarme a otras prácticas, conocer distintas perspectivas y ampliar mis intereses tanto en el ámbito artístico como en el académico.
+También acompañé a \href{https://github.com/montoyamoraga}{Aarón Montoya} en ensayos y presentaciones. Por otra parte, asistí a clases, simposios y congresos, entre ellos algunas clases impartidas por profesores vinculados a programas de doctorado. Estas instancias me permitieron conocer investigaciones y perspectivas distintas, que también nutrieron mis propios intereses.
 
 \end{multicols}
 % Fotos del lanzamiento de Subrealistas en el GAM, del mismo tamaño: antes de presentar y la tocata.
@@ -480,7 +511,7 @@ También acompañé a \href{https://github.com/montoyamoraga}{Aarón} en distint
 \begin{minipage}[t]{\anchocol}
   \centering\fotorecorte{\anchocol}{0.69\anchocol}{1.3333}{0.5}{0.55}{semana-14/imagenes/foto-53.jpg}\par
   \vspace{0.35em}
-  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Antes de presentar, en el lanzamiento del disco Subrealistas en el GAM.\par}
+  {\scriptsize\lineskiplimit=-\maxdimen\baselineskip=1.45\baselineskip\vspace{1.3em}\color{gris}\itshape Antes de presentar, en el lanzamiento del disco Subrealistas en el GAM, el 30 de octubre de 2026.\par}
 \end{minipage}%
 \hspace{\columnsep}%
 \begin{minipage}[t]{\anchocol}
@@ -503,7 +534,7 @@ También aprendí a trabajar con clientes y a traducir sus ideas en propuestas c
 
 Reconocí la importancia del lenguaje dentro del diseño. Nombrar las cosas, buscar las palabras precisas e incluso crear otras nuevas es parte del trabajo, ya que nos permite comunicar y desarrollar un proyecto en distintos contextos, con personas que se dedican a la síntesis, con académicos o con quienes simplemente sienten curiosidad por el ruido. En esa misma línea, tomé conciencia de la necesidad urgente de construir una bibliografía que permita respaldar nuestras decisiones, dar sustento a lo que hacemos y situar el proyecto dentro de una conversación más amplia.
 
-Me gusta pensar en mi paso por esta práctica como una metamorfosis hacia una vida académica y creativa más exigente y comprometida. Creo que este semestre fue crucial en mi vida profesional, ya que pude crecer sin miedo, reconocer nuevos caminos por los que podría desarrollarme y descubrir otras formas de ejercer la interdisciplinariedad que tanto buscamos. Esta es una de las razones por las que pretendo dedicarme a la academia y por las que me cautiva tanto la Popusíntesis: hacer las cosas más populares, abrir estos espacios a más personas, crear instancias para compartir conocimientos y discutir ideas, porque de esos espacios llenos de sensibilidad y de ese apoyo surgen cosas bonitas.
+Me gusta pensar en mi paso por esta práctica como una metamorfosis hacia una vida académica y creativa más exigente y comprometida. Creo que este semestre fue crucial en mi vida profesional, ya que pude crecer sin miedo, reconocer nuevos caminos por los que podría desarrollarme y descubrir otras formas de ejercer la interdisciplinariedad que tanto buscamos. Esta es una de las razones por las que pretendo dedicarme a la academia y por las que me cautiva tanto la Popusintesíntesis: hacer más popular la síntesis, abrir estos espacios a más personas, crear instancias para compartir conocimientos y discutir ideas, porque de esos espacios llenos de sensibilidad y de ese apoyo surgen cosas bonitas.
 
 Nuevamente, rescato la importancia de trabajar en comunidad, en pequeños grupos de profesionales. Entiendo a un profesional como alguien que dedica su tiempo a desarrollarse integralmente, a compartir sus conocimientos y a ponerlos en práctica junto a otras personas. Incluso entre amigues, creo que estas instancias de colaboración son indispensables.
 
@@ -526,14 +557,14 @@ Nuevamente, rescato la importancia de trabajar en comunidad, en pequeños grupos
 \item \textbf{Robert Ashley, Robert Wilson, David Behrman y Gordon Mumma:} Artistas que quiero investigar para tener más contexto del arte electrónico.
 \item \textbf{Noctilucente y Martín Gubbins:} Su performance audiovisual de escucha colectiva, donde la voz y los poemas de Martín eran intervenidos por efectos sonoros, me motivó a atreverme a usar MIDI.
 \item \textbf{Felipe Cussen:} Su presentación, en la que el lenguaje se convertía en una serie de sonidos, me sorprendió.
-\item \textbf{Ensamble Místico:} Noctilucente, Tarix, María José Parga y \href{https://github.com/montoyamoraga}{Aarón}, con una performance que combinaba distintas manifestaciones sonoras.
+\item \textbf{Ensamble Místico:} Noctilucente, Tarix, María José Parga y \href{https://github.com/montoyamoraga}{Aarón Montoya}, con una performance que combinaba distintas manifestaciones sonoras.
 \end{itemize}
 \seccion{Síntesis y sintetizadores}
 \begin{itemize}
 \item \textbf{\href{https://www.oskitone.com/}{Oskitone}:} Empresa de sintetizadores con un fuerte enfoque en la educación.
 \item \textbf{\href{https://benjiaomodular.com/about/}{Benjiaomodular}:} Módulos Eurorack de diseño abierto.
 \item \textbf{\href{https://www.kickstarter.com/projects/oficinadesonido/my-first-modular}{My First Modular}:} Sintetizador que reúne los módulos esenciales para quienes se inician en el formato Eurorack.
-\item \textbf{\href{https://patch-point.com/collections/ciat-lonbarde}{Ciat-Lonbarde}, \href{https://www.ctrl-mod.com/collections/ephemera}{Ctrl-Mod Ephemera}, \href{https://www.tatsuyatakahashi.com/}{Tatsuya Takahashi} y \href{https://petermopar.blogspot.com/search}{Peter Mopar}:} Instrumentos y diseñadores que quiero investigar.
+\item \textbf{\href{https://patch-point.com/collections/ciat-lonbarde}{Ciat-Lonbarde}, \href{https://www.ctrl-mod.com/collections/ephemera}{Ctrl-Mod Ephemera}, \href{https://www.tatsuyatakahashi.com/}{Tatsuya Takahashi} y \href{https://petermopar.blogspot.com/search}{Peter Blasser}:} Instrumentos y diseñadores que quiero investigar.
 \item \textbf{ARP 2600 y Korg Minilogue:} Sintetizadores de referencia.
 \item \textbf{Arduino:} Referente por su relación con la computación física y los objetos interactivos.
 \end{itemize}
@@ -543,11 +574,11 @@ Nuevamente, rescato la importancia de trabajar en comunidad, en pequeños grupos
 \item \textbf{\href{https://www.thonk.co.uk/}{Thonk}:} Tienda de componentes para sintetizadores, de donde tomé las medidas de las perillas y los potenciómetros.
 \item \textbf{Boss CH-2:} Pedal que sigue el estándar de entrada a la derecha y salida a la izquierda.
 \item \textbf{Drum Thing de Electro-Faustus:} Ejemplo de amplificador para micrófono piezoeléctrico.
-\item \textbf{\href{https://cults3d.com/es/modelo-3d/artilugios/1590a-pedal-case-enclosure-3d-printable}{Caja 1590A imprimible en 3D}:} Modelo que revisé como referencia para la caja de Tacto 48.
+\item \textbf{\href{https://cults3d.com/es/modelo-3d/artilugios/1590a-pedal-case-enclosure-3d-printable}{Caja 1590A imprimible en 3D}:} Modelo que revisé como referencia para la caja de tacto48.
 \end{itemize}
 \seccion{Gráficas algorítmicas}
 \begin{itemize}
-\item \textbf{Mark Wilson, Vera Molnár, Jean-Pierre Hébert, Roman Verostko y Victor Vasarely:} Referentes revisados en la clase de efectos visuales y formas de Christian Oyarzún, en el Magíster en Artes Mediales de la Universidad de Chile.
+\item \textbf{Mark Wilson, Vera Molnár, Jean-Pierre Hébert, Roman Verostko y Victor Vasarely:} Referentes revisados en Laboratorio A, la clase de Christian Oyarzún en el Magíster en Artes Mediales de la Universidad de Chile, dedicada solo a programar gráficas con \textbf{p5.js}.
 \end{itemize}
 \seccion{Portafolio web}
 \begin{itemize}

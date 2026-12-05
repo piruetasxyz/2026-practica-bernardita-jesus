@@ -28,7 +28,7 @@
 \usepackage{fancyhdr}
 \usepackage{tocloft}
 \usepackage{pgfgantt}% también carga tikz, que dibuja los paneles de la portada
-\usetikzlibrary{positioning}
+\usetikzlibrary{positioning,arrows.meta}
 \usepackage[hidelinks]{hyperref}
 
 % --- colores: negro, gris y un rosado de acento, el mismo de los renders
@@ -159,12 +159,12 @@
 % organigrama: un nivel por fila, unidos por una línea vertical. #1 título, #2 niveles separados por coma,
 % cada nivel como {nombre}{rol}
 \tikzset{nivel/.style={draw=acento, line width=0.6pt, rounded corners=2pt, fill=white, align=center,
-  minimum width=6.2cm, inner sep=3.5pt, font={\fontsize{6.8}{8.6}\selectfont\lineskiplimit=-100pt\relax}}}
+  minimum width=7.4cm, inner sep=5pt, font={\fontsize{8.4}{10.6}\selectfont\lineskiplimit=-100pt\relax}}}
 \newcommand{\nivelorg}[2]{{\bfseries #1}\\{\color{gris}#2}}
 \newcommand{\organigrama}[2]{%
   \begin{minipage}[t]{0.47\textwidth}\centering
-  {\titulossemi\small\color{turquesa}#1\par}\vspace{0.3em}
-  \begin{tikzpicture}[node distance=0.32cm]
+  {\titulossemi\normalsize\color{turquesa}#1\par}\vspace{1.1em}
+  \begin{tikzpicture}[node distance=0.45cm]
     \foreach \texto [count=\n] in {#2} {
       \ifnum\n=1 \node[nivel] (n\n) {\texto};
       \else \pgfmathtruncatemacro{\ant}{\n-1}\node[nivel, below=of n\ant] (n\n) {\texto};
@@ -172,6 +172,13 @@
       \fi}
   \end{tikzpicture}
   \end{minipage}}
+
+% infografía de la metodología: cada paso es un título con su número y, debajo, una caja gris con sus tareas
+% en cursiva. #1 nombre del nodo, #2 número, #3 título, #4 tareas separadas por \\
+\newcommand{\pasometodo}[4]{%
+  \node[anchor=north, align=center, font=\titulossemi\footnotesize] (#1t) {{\color{acento}#2.}~#3};
+  \node[below=0.12cm of #1t, draw=grisclaro, line width=0.6pt, align=center, minimum width=3.5cm, inner sep=4pt,
+    font={\fontsize{6.6}{8.6}\selectfont\itshape\color{gris}}] (#1) {#4};}
 
 % capítulo con título grande y subtítulo, con la misma forma que los proyectos:
 % #2 título, #3 subtítulo, #4 entrada del índice, #5 encabezado de página
@@ -186,7 +193,7 @@
 
 % ficha de proyecto
 \newenvironment{ficha}{%
-  \par\noindent\small\renewcommand{\arraystretch}{1.1}%
+  \par\noindent\small\renewcommand{\arraystretch}{1.45}%
   \tabularx{\linewidth}{@{}>{\bfseries}p{4.2cm} X@{}}}{\endtabularx\par}
 
 % línea gris que separa una ficha de lo que va antes
